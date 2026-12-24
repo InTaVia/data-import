@@ -1,9 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-import * as XLSX from "xlsx";
-
-import { type ImportData, readDataFromXlsxWorkbook, transformData } from "../src";
+import { type ImportData, readDataFromXlsxWorkbook, readXlsxFile, transformData } from "../src";
 
 interface Dataset {
     fileName: string;
@@ -35,7 +33,6 @@ export const fixturesFolder = join(process.cwd(), "public", "fixtures");
 export async function convertDataset(dataset: Dataset): Promise<ImportData> {
     const { fileName, idPrefix, collectionLabels } = dataset;
     const buffer = await readFile(join(process.cwd(), "public", "data", fileName));
-    const workbook = XLSX.read(buffer, { type: "buffer" });
-    const input = readDataFromXlsxWorkbook(workbook, idPrefix);
+    const input = readDataFromXlsxWorkbook(await readXlsxFile(buffer), idPrefix);
     return transformData({ input, idPrefix, collectionLabels });
 }

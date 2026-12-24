@@ -1,13 +1,11 @@
-import type { WorkBook } from "xlsx";
-import { utils as xlsxUtils } from "xlsx";
-
 import { sheetKinds, prefixProps } from "./config";
+import type { XlsxSheet } from "./read-xlsx-file";
 
 export function readDataFromXlsxWorkbook(
-    workbook: WorkBook,
+    sheets: Array<XlsxSheet>,
     idPrefix: string,
 ): Array<Record<string, unknown>> {
-    const worksheetNames = workbook.SheetNames;
+    const worksheetNames = sheets.map((sheet) => sheet.name);
     let input: Array<Record<string, unknown>> = [];
     for (const sheetKind of sheetKinds) {
         const matchedSheetNames = worksheetNames.filter((wsName) => {
@@ -15,10 +13,10 @@ export function readDataFromXlsxWorkbook(
         });
 
         for (const matchedSheetName of matchedSheetNames) {
-            const sheet = workbook.Sheets[matchedSheetName];
+            const sheet = sheets.find((sheet) => sheet.name === matchedSheetName);
 
             if (sheet != null) {
-                let jsonInput = xlsxUtils.sheet_to_json(sheet) as Array<Record<string, unknown>>;
+                let jsonInput = sheet.rows;
 
                 /** Filter out keys with whitespace-only values. */
                 jsonInput = jsonInput

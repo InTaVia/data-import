@@ -14,8 +14,7 @@
         "default": "./dist/index.js"
     },
     "files": [
-        "dist",
-        "THIRD_PARTY_LICENSES"
+        "dist"
     ],
     "sideEffects": false,
     "engines": {
@@ -39,7 +38,8 @@
     },
     "dependencies": {
         "@intavia/api-client": "^0.1.27",
-        "lodash.isequal": "^4.5.0"
+        "lodash.isequal": "^4.5.0",
+        "read-excel-file": "^9.3.32"
     },
     "devDependencies": {
         "@changesets/changelog-github": "^2.0.1",
@@ -53,7 +53,6 @@
         "oxlint-tsgolint": "^7.1.2000",
         "tsdown": "^0.23.12",
         "tsx": "^4.23.16",
-        "typescript": "~7.1.2",
-        "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+        "typescript": "~7.1.2"
     }
 }

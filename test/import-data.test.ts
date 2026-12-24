@@ -3,10 +3,8 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { test } from "node:test";
 
-import * as XLSX from "xlsx";
-
 import { convertDataset, datasets, fixturesFolder } from "../scripts/datasets";
-import { readDataFromXlsxWorkbook, transformData } from "../src";
+import { importData, type ImportData, readDataFromXlsxWorkbook, transformData } from "../src";
 
 for (const dataset of datasets) {
     test(`converts ${dataset.fileName}`, async () => {
@@ -18,12 +16,37 @@ for (const dataset of datasets) {
     });
 }
 
-function convertRows(sheetName: string, rows: Array<Record<string, unknown>>) {
-    const workbook = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(workbook, XLSX.utils.json_to_sheet(rows), sheetName);
-    const input = readDataFromXlsxWorkbook(workbook, "test");
+function convertRows(name: string, rows: Array<Record<string, unknown>>) {
+    const input = readDataFromXlsxWorkbook([{ name, rows }], "test");
     return transformData({ input, idPrefix: "test" });
 }
+
+function importFile(file: File) {
+    return new Promise<ImportData>((resolve, reject) => {
+        importData({
+            file,
+            onSuccess: resolve,
+            onError(message) {
+                reject(new Error(message));
+            },
+        });
+    });
+}
+
+test("imports dates", async () => {
+    const buffer = await readFile("public/data/data-hofburg.xlsx");
+    const data = await importFile(new File([buffer], "hofburg.xlsx"));
+    /** Cell is formatted as date in excel. */
+    const event = data.events?.find((event) => event.id === "hofburg-GIE01");
+    assert.equal(event?.startDate, "1918-11-12");
+    /** Cell contains text. */
+    const other = data.events?.find((event) => event.id === "hofburg-CHE69");
+    assert.equal(other?.startDate, "1898-01-01");
+});
+
+test("reports files which cannot be read", async () => {
+    await assert.rejects(importFile(new File(["invalid"], "invalid.xlsx")), /import error/);
+});
 
 test("converts persons with occupations", () => {
     const data = convertRows("person", [
