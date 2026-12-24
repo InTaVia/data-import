@@ -1,5 +1,11 @@
 # @intavia/data-import
 
+## 0.3.1
+
+### Patch Changes
+
+- [#29](https://github.com/InTaVia/data-import/pull/29) [`93a90c3`](https://github.com/InTaVia/data-import/commit/93a90c36b3ddf99f1fcc57aa72dcc5de7c4daebe) Thanks [@stefanprobst](https://github.com/stefanprobst)! - Update `@intavia/api-client` to 0.2.0, which uses `zod` 4. Error messages for invalid entries have a different wording.
+
 ## 0.3.0
 
 ### Minor Changes
