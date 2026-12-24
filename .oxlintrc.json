@@ -1,12 +1,6 @@
 {
     "$schema": "./node_modules/oxlint/configuration_schema.json",
-    "plugins": [
-        "typescript",
-        "unicorn",
-        "oxc",
-        "import",
-        "promise"
-    ],
+    "plugins": ["typescript", "unicorn", "oxc", "import", "promise"],
     "categories": {
         "correctness": "error",
         "suspicious": "error"
@@ -43,14 +37,10 @@
         "typescript/restrict-template-expressions": "off",
         "unicorn/prefer-add-event-listener": "off"
     },
-    "ignorePatterns": [
-        "dist"
-    ],
+    "ignorePatterns": ["dist"],
     "overrides": [
         {
-            "files": [
-                "test/**/*.ts"
-            ],
+            "files": ["test/**/*.ts"],
             "rules": {
                 "typescript/no-floating-promises": "off"
             }

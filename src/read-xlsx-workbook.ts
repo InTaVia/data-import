@@ -1,10 +1,11 @@
 import type { WorkBook } from "xlsx";
 import { utils as xlsxUtils } from "xlsx";
+
 import { sheetKinds, prefixProps } from "./config";
 
 export function readDataFromXlsxWorkbook(
     workbook: WorkBook,
-    idPrefix: string
+    idPrefix: string,
 ): Array<Record<string, unknown>> {
     const worksheetNames = workbook.SheetNames;
     let input: Array<Record<string, unknown>> = [];
@@ -26,7 +27,7 @@ export function readDataFromXlsxWorkbook(
                             Object.entries(jsonObject).filter(([_, value]) => {
                                 const valueStr: string = String(value);
                                 return value != null && valueStr.trim().length > 0;
-                            })
+                            }),
                         );
 
                         for (const prefixProp of prefixProps) {

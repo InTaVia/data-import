@@ -1,4 +1,5 @@
 import { Biography } from "@intavia/api-client";
+
 import { biographyTargetProps } from "./config";
 import { biographyPropertyMappers } from "./data-mappers";
 

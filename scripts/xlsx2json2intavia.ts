@@ -1,6 +1,8 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+
 import { keyBy } from "@stefanprobst/key-by";
+
 import { convertDataset, datasets, fixturesFolder } from "./datasets";
 
 async function writeJson(fileName: string, data: unknown) {

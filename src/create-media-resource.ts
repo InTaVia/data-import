@@ -1,4 +1,5 @@
 import { MediaResource } from "@intavia/api-client";
+
 import { mediaTargetProps } from "./config";
 import { mediaPropertyMappers } from "./data-mappers";
 import { VocabularyIdAndEntry } from "./types";

@@ -7,11 +7,11 @@ InTaVia offers the possibility to integrate local, self-compiled data into the f
 
 Explore the use case examples that have been created in the course of the InTaVia project:
 
--   [Albrecht Dürer](data-duerer_english.xlsx)
--   [Pier Paolo Vergerio](data-vergerio.xlsx)
--   [Herwig Zens](data-zens.xlsx)
--   [Ernest Adamič](data-ernest-adamic.xlsx)
--   [Hofburg Construction History](data-hofburg.xlsx)
+- [Albrecht Dürer](data-duerer_english.xlsx)
+- [Pier Paolo Vergerio](data-vergerio.xlsx)
+- [Herwig Zens](data-zens.xlsx)
+- [Ernest Adamič](data-ernest-adamic.xlsx)
+- [Hofburg Construction History](data-hofburg.xlsx)
 
 ## The Master Template
 
@@ -19,9 +19,9 @@ To start your own project, download the [master template](intavia-local-data-mas
 
 In the file you can find predefined tabs, including `column-description` where you find detailed information about the different columns of each tab (including if a field is mandatory or optional):
 
--   entity tabs (only one each allowed): `person`, `cultural-heritage-object`, `group`, `place`
--   event tabs (many tabs allowed, have to start with 'event-'): `event-...`
--   context abs (only one each allowed): `media`, `biography`
+- entity tabs (only one each allowed): `person`, `cultural-heritage-object`, `group`, `place`
+- event tabs (many tabs allowed, have to start with 'event-'): `event-...`
+- context abs (only one each allowed): `media`, `biography`
 
 ### Adding Entities
 
@@ -61,11 +61,11 @@ Example of an education event with student, institution, teachers, place and dur
 
 where
 
--   `pr-001` is the **entity id** of the student `Gustav Klimt` listed in the `person` tab
--   `pl-001` is the **entity id** of the location `Vienna` listed in the `place` tab
--   `gr-001` is the **entity id** of the institution `University of Applied Arts Vienna` listed in the `group` tab
--   `pr-002` is the **entity id** of the teacher `Ferdinand Laufberger` listed in the `person` tab
--   `pr-003` is the **entity id** of the teacher `Julius Victor Berger` listed in the `person` tab
+- `pr-001` is the **entity id** of the student `Gustav Klimt` listed in the `person` tab
+- `pl-001` is the **entity id** of the location `Vienna` listed in the `place` tab
+- `gr-001` is the **entity id** of the institution `University of Applied Arts Vienna` listed in the `group` tab
+- `pr-002` is the **entity id** of the teacher `Ferdinand Laufberger` listed in the `person` tab
+- `pr-003` is the **entity id** of the teacher `Julius Victor Berger` listed in the `person` tab
 
 ## Import Data
 

@@ -99,7 +99,7 @@ export const entityPropertyMappers: Record<string, Mapper> = {
                                 label: providers[pId].label,
                                 url: providers[pId].baseUrl.replace(
                                     "$id",
-                                    linkedId as string
+                                    linkedId as string,
                                 ) as UrlString,
                             };
                         } else if (pId === "url") {

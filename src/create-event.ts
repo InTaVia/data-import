@@ -1,8 +1,5 @@
-import type {
-    Entity,
-    EventEntityRelation,
-    Event,
-} from "@intavia/api-client";
+import type { Entity, EventEntityRelation, Event } from "@intavia/api-client";
+
 import { eventTargetProps } from "./config";
 import { eventPropertyMappers } from "./data-mappers";
 import type { UnmappedProps, VocabularyIdAndEntry } from "./types";
@@ -94,7 +91,7 @@ export function createEvent(entry: Record<string, unknown>): CreateEventReturn {
         const messages = [];
         for (const properties of unmappedProperties.properties) {
             messages.push(
-                `${properties.targetProperty} => ${properties.requiredSourceProperties.join(", ")}`
+                `${properties.targetProperty} => ${properties.requiredSourceProperties.join(", ")}`,
             );
         }
         unmappedProperties.error = `the following target properties of event (id: ${
@@ -122,7 +119,7 @@ interface CreateEventEntityRelationReturn {
 }
 
 export function createEventEntityRelation(
-    entry: Record<string, unknown>
+    entry: Record<string, unknown>,
 ): CreateEventEntityRelationReturn {
     const mapper = eventPropertyMappers["relations"];
 

@@ -1,5 +1,6 @@
-import * as XLSX from "xlsx";
 import type { Biography, Entity, Event, MediaResource, VocabularyEntry } from "@intavia/api-client";
+import * as XLSX from "xlsx";
+
 import { readDataFromXlsxWorkbook } from "./read-xlsx-workbook";
 import { transformData } from "./transform-data";
 import { TagCandidate } from "./types";
@@ -66,7 +67,7 @@ export function importData(params: ImportDataParams): void {
 export function readJsonFile(
     file: File,
     onSuccess: (data: ImportData) => void,
-    onError: (error: string) => void
+    onError: (error: string) => void,
 ) {
     const reader = new FileReader();
     reader.addEventListener("load", () => {

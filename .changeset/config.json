@@ -2,10 +2,7 @@
   "$schema": "https://unpkg.com/@changesets/config/schema.json",
   "access": "public",
   "baseBranch": "main",
-  "changelog": [
-    "@changesets/changelog-github",
-    { "repo": "InTaVia/data-import" }
-  ],
+  "changelog": ["@changesets/changelog-github", { "repo": "InTaVia/data-import" }],
   "commit": false,
   "updateInternalDependencies": "patch"
 }
