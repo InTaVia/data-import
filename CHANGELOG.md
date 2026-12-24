@@ -1,5 +1,11 @@
 # @intavia/data-import
 
+## 0.3.0
+
+### Minor Changes
+
+- [#27](https://github.com/InTaVia/data-import/pull/27) [`7fecbc8`](https://github.com/InTaVia/data-import/commit/7fecbc8569e19e4716f804567d420ab33e18ca5c) Thanks [@stefanprobst](https://github.com/stefanprobst)! - Replace `xlsx`, which has known vulnerabilities, with `read-excel-file`. Cells which are formatted as date in Excel are now imported as ISO date, instead of the internal number used by Excel. `readDataFromXlsxWorkbook` now expects the result of the new `readXlsxFile` function. The package is now published as ES module only, and requires Node.js 22 or later.
+
 ## 0.2.0
 
 ### Minor Changes
