@@ -37,7 +37,7 @@
         "validate": "npm run format:check && npm run lint:check && npm run types:check && npm run test"
     },
     "dependencies": {
-        "@intavia/api-client": "^0.1.27",
+        "@intavia/api-client": "^0.2.0",
         "lodash.isequal": "^4.5.0",
         "read-excel-file": "^9.3.32"
     },
