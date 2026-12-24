@@ -1,15 +1,8 @@
-import type {
-    Entity,
-    EntityRelationRole,
-    EventEntityRelation,
-    Event,
-    InternationalizedLabel,
-    VocabularyEntry,
-} from "@intavia/api-client";
+import type { Entity, EventEntityRelation, Event } from "@intavia/api-client";
+
 import { eventTargetProps } from "./config";
 import { eventPropertyMappers } from "./data-mappers";
 import type { UnmappedProps, VocabularyIdAndEntry } from "./types";
-import { Buffer } from "buffer";
 
 interface CreateEventReturn {
     event: Event;
@@ -98,7 +91,7 @@ export function createEvent(entry: Record<string, unknown>): CreateEventReturn {
         const messages = [];
         for (const properties of unmappedProperties.properties) {
             messages.push(
-                `${properties.targetProperty} => ${properties.requiredSourceProperties.join(", ")}`
+                `${properties.targetProperty} => ${properties.requiredSourceProperties.join(", ")}`,
             );
         }
         unmappedProperties.error = `the following target properties of event (id: ${
@@ -126,7 +119,7 @@ interface CreateEventEntityRelationReturn {
 }
 
 export function createEventEntityRelation(
-    entry: Record<string, unknown>
+    entry: Record<string, unknown>,
 ): CreateEventEntityRelationReturn {
     const mapper = eventPropertyMappers["relations"];
 
@@ -145,7 +138,6 @@ export function createEventEntityRelation(
 
     const isUpstream =
         base64regex.test(base64candidate) && atob(base64candidate).startsWith("http");
-    // Buffer.from(base64candidate, "base64").toString("utf-8").startsWith("http");
 
     const result: CreateEventEntityRelationReturn = {};
 

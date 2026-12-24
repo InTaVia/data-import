@@ -28,7 +28,7 @@ export function validateEntity(entity: Entity): ValidateEntityReturn {
     }
 
     if (result) {
-        if (result.success === true) {
+        if (result.success) {
             return { data: result.data };
         } else {
             return { error: result.error };

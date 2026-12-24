@@ -6,7 +6,7 @@ import type {
     EntityEventRelation,
 } from "@intavia/api-client";
 
-import { entityTargetPropsByKind, excludeProps } from "./config";
+import { entityTargetPropsByKind } from "./config";
 import { entityPropertyMappers } from "./data-mappers";
 import type { UnmappedProps, VocabularyIdAndEntry } from "./types";
 import { validateEntity } from "./validate";
@@ -88,7 +88,7 @@ export function createEntity(params: CreateEntityParams): CreateEntityReturn {
         const messages = [];
         for (const properties of unmappedProperties.properties) {
             messages.push(
-                `${properties.targetProperty} => ${properties.requiredSourceProperties.join(", ")}`
+                `${properties.targetProperty} => ${properties.requiredSourceProperties.join(", ")}`,
             );
         }
         unmappedProperties.error = `the following target properties of entity (id: ${
@@ -110,7 +110,7 @@ export function createEntity(params: CreateEntityParams): CreateEntityReturn {
 }
 
 export function createEntityEventRelations(
-    events: Array<Event>
+    events: Array<Event>,
 ): Record<Entity["id"], Array<EntityEventRelation>> {
     const entityEventRelations = {} as Record<Entity["id"], Array<EntityEventRelation>>;
     const mapper = entityPropertyMappers["relations"];
@@ -125,7 +125,7 @@ export function createEntityEventRelations(
                     entityEventRelations[relation.entity] = [];
                 }
                 entityEventRelations[relation.entity].push(
-                    mapper.mapper({ event: event.id, relationRole: relation.role })
+                    mapper.mapper({ event: event.id, relationRole: relation.role }),
                 );
             }
         }

@@ -1,12 +1,13 @@
 import type { EntityKind, Entity, EntityEventRelation, Event } from "@intavia/api-client";
 import { isEntityKind } from "@intavia/api-client";
+
+import { createBiography } from "./create-biography";
 import { createEntity, createEntityEventRelations } from "./create-entity";
 import { createEvent, createEventEntityRelation } from "./create-event";
-import type { TagCandidate, VocabularyIdAndEntry } from "./types";
+import { createMediaResource } from "./create-media-resource";
 import { CollectionCandidate, ImportData } from "./import-data";
 import { arrayContainsObject, unique } from "./lib";
-import { createBiography } from "./create-biography";
-import { createMediaResource } from "./create-media-resource";
+import type { TagCandidate, VocabularyIdAndEntry } from "./types";
 
 interface TransformDataParams {
     input: Array<Record<string, unknown>>;
@@ -30,7 +31,7 @@ export function transformData(params: TransformDataParams): ImportData {
     const upstreamEntityIds: ImportData["upstreamEntityIds"] = [];
 
     const registerVocabularyEntries = (
-        vocabularyEntries: Array<VocabularyIdAndEntry> | undefined
+        vocabularyEntries: Array<VocabularyIdAndEntry> | undefined,
     ) => {
         if (vocabularyEntries !== undefined) {
             for (const vocabulary of vocabularyEntries) {
@@ -46,7 +47,7 @@ export function transformData(params: TransformDataParams): ImportData {
     };
 
     const registerUpstreamEntities = (
-        _upstreamEntities: ImportData["upstreamEntityIds"] | undefined
+        _upstreamEntities: ImportData["upstreamEntityIds"] | undefined,
     ) => {
         if (_upstreamEntities !== undefined) {
             for (const upstreamEntity of _upstreamEntities) {
@@ -105,12 +106,10 @@ export function transformData(params: TransformDataParams): ImportData {
 
         /** ENTITIES */
         if (isEntityKind(kind)) {
-            const { entity, vocabularyEntries, validationResult, unmappedProperties } =
-                createEntity({
-                    entry,
-                    kind,
-                });
-            // console.log(unmappedProperties);
+            const { entity, vocabularyEntries, validationResult } = createEntity({
+                entry,
+                kind,
+            });
 
             //if validation has error > add to unmappedEntries and continue
             if (validationResult !== undefined && validationResult.error !== undefined) {
@@ -156,8 +155,7 @@ export function transformData(params: TransformDataParams): ImportData {
                 });
             } else {
                 // Create new event
-                const { event, vocabularyEntries, upstreamEntities, unmappedProperties } =
-                    createEvent(entry);
+                const { event, vocabularyEntries, upstreamEntities } = createEvent(entry);
                 events.push(event);
                 registerVocabularyEntries(vocabularyEntries);
                 registerUpstreamEntities(upstreamEntities);
@@ -239,7 +237,7 @@ export function transformData(params: TransformDataParams): ImportData {
                 ...new Set(
                     events
                         .filter((event) => eventGroups[eventGroup].includes(event.id))
-                        .flatMap((event) => event.relations.map((relations) => relations.entity))
+                        .flatMap((event) => event.relations.map((relations) => relations.entity)),
                 ),
             ],
             events: eventGroups[eventGroup],

@@ -1,52 +1,58 @@
 {
     "name": "@intavia/data-import",
     "version": "0.2.0",
-    "main": "./dist/index.cjs",
-    "types": "./dist/index.d.ts",
-    "type": "module",
     "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/InTaVia/data-import.git"
+    },
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
     "exports": {
         "types": "./dist/index.d.ts",
-        "default": "./dist/index.modern.js"
+        "default": "./dist/index.js"
     },
     "files": [
         "dist"
     ],
     "sideEffects": false,
     "engines": {
-        "node": ">=18",
-        "npm": ">=8"
+        "node": ">=22"
     },
-    "packageManager": "npm@8.19.2",
     "scripts": {
-        "build": "rm -rf dist && microbundle --format cjs,modern ./src/index.ts",
+        "build": "tsdown",
         "changeset:add": "changeset add",
         "changeset:status": "changeset status --verbose",
         "ci:release": "npm run build && changeset publish",
-        "generate:xlsx2json2intavia": "ts-node --project ./tsconfig.node.json ./scripts/xlsx2json2intavia",
-        "test": "uvu -r tsm test"
+        "format:check": "oxfmt --check",
+        "format:fix": "oxfmt",
+        "generate:xlsx2json2intavia": "tsx ./scripts/xlsx2json2intavia.ts && oxfmt public/fixtures",
+        "lint:check": "oxlint",
+        "lint:fix": "oxlint --fix",
+        "prepare": "lefthook install || exit 0",
+        "prepublishOnly": "npm run build",
+        "test": "tsx --test \"./test/**/*.test.ts\"",
+        "types:check": "tsc --noEmit",
+        "validate": "npm run format:check && npm run lint:check && npm run types:check && npm run test"
     },
     "dependencies": {
-        "@intavia/api-client": "^0.1.25",
-        "buffer": "^6.0.3",
+        "@intavia/api-client": "^0.1.27",
         "lodash.isequal": "^4.5.0",
-        "xlsx": "^0.18.5"
+        "read-excel-file": "^9.3.32"
     },
     "devDependencies": {
-        "@changesets/changelog-github": "^0.4.8",
-        "@changesets/cli": "^2.26.0",
+        "@changesets/changelog-github": "^2.0.1",
+        "@changesets/cli": "^3.2.0",
         "@stefanprobst/key-by": "^1.0.1",
-        "@types/lodash.isequal": "^4.5.6",
-        "@types/prettier": "^2.7.2",
-        "microbundle": "^0.15.1",
-        "prettier": "^2.8.3",
-        "ts-node": "^10.9.1",
-        "tsm": "^2.3.0",
-        "typescript": "^4.9.4",
-        "uvu": "^0.5.6"
-    },
-    "prettier": {
-        "printWidth": 100,
-        "tabWidth": 4
+        "@types/lodash.isequal": "^4.5.8",
+        "@types/node": "^26.6.12",
+        "lefthook": "^2.3.3",
+        "oxfmt": "^0.84.0",
+        "oxlint": "^1.99.0",
+        "oxlint-tsgolint": "^7.1.2000",
+        "tsdown": "^0.23.12",
+        "tsx": "^4.23.16",
+        "typescript": "~7.1.2"
     }
 }

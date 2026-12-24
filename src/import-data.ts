@@ -1,5 +1,6 @@
-import * as XLSX from "xlsx";
 import type { Biography, Entity, Event, MediaResource, VocabularyEntry } from "@intavia/api-client";
+
+import { readXlsxFile } from "./read-xlsx-file";
 import { readDataFromXlsxWorkbook } from "./read-xlsx-workbook";
 import { transformData } from "./transform-data";
 import { TagCandidate } from "./types";
@@ -39,34 +40,21 @@ export function importData(params: ImportDataParams): void {
         collectionLabels,
     } = params;
 
-    const reader = new FileReader();
-
-    reader.onload = function onImportSuccess(event) {
-        const binaryString = event.target?.result;
-        const workbook = XLSX.read(binaryString, { type: "binary" });
-
-        // each row of all sheets is imported to an json object
-        const importedData = readDataFromXlsxWorkbook(workbook, idPrefix);
-        const transformedData: ImportData = transformData({
-            input: importedData,
-            idPrefix,
-            collectionLabels,
+    readXlsxFile(file)
+        .then((sheets) => {
+            // each row of all sheets is imported to an json object
+            const importedData = readDataFromXlsxWorkbook(sheets, idPrefix);
+            return transformData({ input: importedData, idPrefix, collectionLabels });
+        })
+        .then(onSuccess, () => {
+            onError("import error");
         });
-
-        onSuccess(transformedData);
-    };
-
-    reader.onerror = function onImportError() {
-        onError("import error");
-    };
-
-    reader.readAsBinaryString(file);
 }
 
 export function readJsonFile(
     file: File,
     onSuccess: (data: ImportData) => void,
-    onError: (error: string) => void
+    onError: (error: string) => void,
 ) {
     const reader = new FileReader();
     reader.addEventListener("load", () => {

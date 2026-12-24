@@ -4,6 +4,7 @@ export * from "./create-event.js";
 export * from "./data-mappers.js";
 export * from "./import-data.js";
 export * from "./lib.js";
+export * from "./read-xlsx-file.js";
 export * from "./read-xlsx-workbook.js";
 export * from "./transform-data.js";
 export * from "./types.js";
