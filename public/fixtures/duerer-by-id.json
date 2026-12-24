@@ -1749,6 +1749,18 @@
       "biographies": ["duerer-bio-002"],
       "gender": { "id": "female", "label": { "default": "female" } }
     },
+    "duerer-pr-006": {
+      "id": "duerer-pr-006",
+      "label": { "default": "Konrat Meit" },
+      "relations": [
+        { "event": "duerer-macro-ev-027", "role": "role-participated" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-bildhauer", "label": { "default": "Bildhauer" } }
+      ]
+    },
     "duerer-pr-007": {
       "id": "duerer-pr-007",
       "label": { "default": "Karl V" },
@@ -6972,12 +6984,12 @@
   "biographies": [
     {
       "id": "duerer-bio-001",
-      "text": "Albrecht Dürer (21 May 1471 – 6 April 1528) [...] was a German painter, printmaker, and theorist of the German Renaissance. Born in Nuremberg, Dürer established his reputation and influence across Europe in his twenties due to his high-quality woodcut prints. He was in contact with the major Italian artists of his time, including Raphael, Giovanni Bellini, and Leonardo da Vinci, and from 1512 was patronized by Emperor Maximilian I.\r\n\r\nDürer's vast body of work includes engravings, his preferred technique in his later prints, altarpieces, portraits and self-portraits, watercolours and books. The woodcuts series are more Gothic than the rest of his work. His well-known engravings include the three Meisterstiche (master prints) Knight, Death and the Devil (1513), Saint Jerome in his Study (1514), and Melencolia I (1514). His watercolours mark him as one of the first European landscape artists, while his woodcuts revolutionised the potential of that medium.\r\n\r\nDürer's introduction of classical motifs into Northern art, through his knowledge of Italian artists and German humanists, has secured his reputation as one of the most important figures of the Northern Renaissance. This is reinforced by his theoretical treatises, which involve principles of mathematics, perspective, and ideal proportions. ",
+      "text": "Albrecht Dürer (21 May 1471 – 6 April 1528) [...] was a German painter, printmaker, and theorist of the German Renaissance. Born in Nuremberg, Dürer established his reputation and influence across Europe in his twenties due to his high-quality woodcut prints. He was in contact with the major Italian artists of his time, including Raphael, Giovanni Bellini, and Leonardo da Vinci, and from 1512 was patronized by Emperor Maximilian I.\n\nDürer's vast body of work includes engravings, his preferred technique in his later prints, altarpieces, portraits and self-portraits, watercolours and books. The woodcuts series are more Gothic than the rest of his work. His well-known engravings include the three Meisterstiche (master prints) Knight, Death and the Devil (1513), Saint Jerome in his Study (1514), and Melencolia I (1514). His watercolours mark him as one of the first European landscape artists, while his woodcuts revolutionised the potential of that medium.\n\nDürer's introduction of classical motifs into Northern art, through his knowledge of Italian artists and German humanists, has secured his reputation as one of the most important figures of the Northern Renaissance. This is reinforced by his theoretical treatises, which involve principles of mathematics, perspective, and ideal proportions. ",
       "citation": "https://en.wikipedia.org/wiki/Albrecht_D%C3%Bcrer"
     },
     {
       "id": "duerer-bio-002",
-      "text": "Agnes Dürer née Frey (1475–1539) was the wife of the German artist Albrecht Dürer. During their marriage, which was childless, she was portrayed several times by Dürer.\r\n\r\nAgnes Dürer was the daughter of the coppersmith and lute maker Hans Frey and his wife Anna, a member of the patrician family Rummel. ",
+      "text": "Agnes Dürer née Frey (1475–1539) was the wife of the German artist Albrecht Dürer. During their marriage, which was childless, she was portrayed several times by Dürer.\n\nAgnes Dürer was the daughter of the coppersmith and lute maker Hans Frey and his wife Anna, a member of the patrician family Rummel. ",
       "citation": "https://en.wikipedia.org/wiki/Agnes_D%C3%Bcrer"
     }
   ],
@@ -7049,6 +7061,9 @@
       { "id": "group-type-museum", "label": { "default": "museum" } },
       { "id": "group-type-cemitery", "label": { "default": "cemitery" } }
     ],
+    "occupation": [
+      { "id": "occupation-bildhauer", "label": { "default": "Bildhauer" } }
+    ],
     "place-type": [
       { "id": "place-type-city", "label": { "default": "city" } },
       { "id": "place-type-state", "label": { "default": "state" } }
@@ -7118,25 +7133,7 @@
       }
     ]
   },
-  "unmappedEntries": [
-    {
-      "id": "duerer-pr-006",
-      "label": "Konrat Meit",
-      "gender": "male",
-      "occupations": "Bildhauer",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 7,
-      "error": "validation error for entity in row: 7 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    }
-  ],
+  "unmappedEntries": [],
   "collections": {
     "all": {
       "label": "Albrecht Dürer",
@@ -7257,6 +7254,7 @@
         "duerer-pr-003",
         "duerer-pr-004",
         "duerer-pr-005",
+        "duerer-pr-006",
         "duerer-pr-007",
         "duerer-pr-008",
         "duerer-pr-009",
@@ -8391,6 +8389,7 @@
         "duerer-pr-003",
         "duerer-pr-004",
         "duerer-pr-005",
+        "duerer-pr-006",
         "duerer-pr-007",
         "duerer-pr-008",
         "duerer-pr-009",

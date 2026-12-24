@@ -6,7 +6,7 @@ import type {
     EntityEventRelation,
 } from "@intavia/api-client";
 
-import { entityTargetPropsByKind, excludeProps } from "./config";
+import { entityTargetPropsByKind } from "./config";
 import { entityPropertyMappers } from "./data-mappers";
 import type { UnmappedProps, VocabularyIdAndEntry } from "./types";
 import { validateEntity } from "./validate";

@@ -944,6 +944,564 @@
       "kind": "group",
       "type": { "id": "group-type-museum", "label": { "default": "museum" } }
     },
+    "zens-pr-001": {
+      "id": "zens-pr-001",
+      "label": { "default": "Herwig Zens" },
+      "media": ["zens-m-001"],
+      "relations": [
+        { "event": "zens-ev-000", "role": "role-person_born" },
+        { "event": "zens-ev-001a", "role": "role-student" },
+        { "event": "zens-ev-001b", "role": "role-student" },
+        { "event": "zens-ev-002", "role": "role-student" },
+        { "event": "zens-ev-003", "role": "role-student" },
+        { "event": "zens-ev-004", "role": "role-travelling" },
+        { "event": "zens-ev-005", "role": "role-awardee" },
+        { "event": "zens-ev-006", "role": "role-student" },
+        { "event": "zens-ev-007", "role": "role-student" },
+        { "event": "zens-ev-008", "role": "role-profession" },
+        { "event": "zens-ev-009", "role": "role-profession" },
+        { "event": "zens-ev-010", "role": "role-student" },
+        { "event": "zens-ev-011", "role": "role-awardee" },
+        { "event": "zens-ev-012", "role": "role-profession" },
+        { "event": "zens-ev-013", "role": "role-artist" },
+        { "event": "zens-ev-014", "role": "role-travelling" },
+        { "event": "zens-ev-015", "role": "role-author" },
+        { "event": "zens-ev-016", "role": "role-author" },
+        { "event": "zens-ev-017", "role": "role-author" },
+        { "event": "zens-ev-018", "role": "role-awardee" },
+        { "event": "zens-ev-019", "role": "role-awardee" },
+        { "event": "zens-ev-020", "role": "role-author" },
+        { "event": "zens-ev-021", "role": "role-artist" },
+        { "event": "zens-ev-022", "role": "role-artist" },
+        { "event": "zens-ev-023", "role": "role-artist" },
+        { "event": "zens-ev-024", "role": "role-artist" },
+        { "event": "zens-ev-025", "role": "role-awardee" },
+        { "event": "zens-ev-026", "role": "role-profession" },
+        { "event": "zens-ev-027", "role": "role-artist" },
+        { "event": "zens-ev-028", "role": "role-artist" },
+        { "event": "zens-ev-029", "role": "role-artist" },
+        { "event": "zens-ev-030", "role": "role-artist" },
+        { "event": "zens-ev-031", "role": "role-artist" },
+        { "event": "zens-ev-032", "role": "role-artist" },
+        { "event": "zens-ev-033", "role": "role-artist" },
+        { "event": "zens-ev-034", "role": "role-author" },
+        { "event": "zens-ev-035", "role": "role-artist" },
+        { "event": "zens-ev-036", "role": "role-artist" },
+        { "event": "zens-ev-037", "role": "role-artist" },
+        { "event": "zens-ev-038", "role": "role-artist" },
+        { "event": "zens-ev-039", "role": "role-artist" },
+        { "event": "zens-ev-040", "role": "role-artist" },
+        { "event": "zens-ev-041", "role": "role-author" },
+        { "event": "zens-ev-042", "role": "role-artist" },
+        { "event": "zens-ev-043", "role": "role-artist" },
+        { "event": "zens-ev-044", "role": "role-artist" },
+        { "event": "zens-ev-045", "role": "role-artist" },
+        { "event": "zens-ev-046", "role": "role-awardee" },
+        { "event": "zens-ev-047", "role": "role-artist" },
+        { "event": "zens-ev-048", "role": "role-artist" },
+        { "event": "zens-ev-049", "role": "role-artist" },
+        { "event": "zens-ev-050", "role": "role-artist" },
+        { "event": "zens-ev-051", "role": "role-awardee" },
+        { "event": "zens-ev-052", "role": "role-artist" },
+        { "event": "zens-ev-053", "role": "role-awardee" },
+        { "event": "zens-ev-054", "role": "role-artist" },
+        { "event": "zens-ev-055", "role": "role-author" },
+        { "event": "zens-ev-056", "role": "role-artist" },
+        { "event": "zens-ev-057", "role": "role-artist" },
+        { "event": "zens-ev-058", "role": "role-artist" },
+        { "event": "zens-ev-059", "role": "role-artist" },
+        { "event": "zens-ev-060", "role": "role-professor_emeritus" },
+        { "event": "zens-ev-061", "role": "role-artist" },
+        { "event": "zens-ev-062", "role": "role-author" },
+        { "event": "zens-ev-063", "role": "role-artist" },
+        { "event": "zens-ev-064", "role": "role-artist" },
+        { "event": "zens-ev-065", "role": "role-artist" },
+        { "event": "zens-ev-066", "role": "role-artist" },
+        { "event": "zens-ev-067", "role": "role-author" },
+        { "event": "zens-ev-068", "role": "role-artist" },
+        { "event": "zens-ev-069", "role": "role-artist" },
+        { "event": "zens-ev-070", "role": "role-awardee" },
+        { "event": "zens-ev-071", "role": "role-artist" },
+        { "event": "zens-ev-072", "role": "role-awardee" },
+        { "event": "zens-ev-073", "role": "role-artist" },
+        { "event": "zens-ev-074", "role": "role-artist" },
+        { "event": "zens-ev-075", "role": "role-artist" },
+        { "event": "zens-ev-076", "role": "role-artist" },
+        { "event": "zens-ev-077", "role": "role-artist" },
+        { "event": "zens-ev-078", "role": "role-artist" },
+        { "event": "zens-ev-079", "role": "role-author" },
+        { "event": "zens-ev-080", "role": "role-awardee" },
+        { "event": "zens-ev-081", "role": "role-artist" },
+        { "event": "zens-ev-082", "role": "role-person_died" },
+        { "event": "zens-ev-083", "role": "role-donation" },
+        { "event": "zens-ev-084", "role": "role-awardee" },
+        { "event": "zens-ev-085", "role": "role-exhibition" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-001"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-künstler", "label": { "default": "Künstler" } },
+        {
+          "id": "occupation-kunstpädagoge",
+          "label": { "default": " Kunstpädagoge" }
+        }
+      ]
+    },
+    "zens-pr-002": {
+      "id": "zens-pr-002",
+      "label": { "default": "Oskar Kokoschka" },
+      "media": ["zens-m-002"],
+      "relations": [{ "event": "zens-ev-003", "role": "role-teacher" }],
+      "kind": "person",
+      "biographies": ["zens-bio-003"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-maler", "label": { "default": "Maler" } },
+        { "id": "occupation-grafiker", "label": { "default": " Grafiker" } },
+        {
+          "id": "occupation-schriftsteller",
+          "label": { "default": " Schriftsteller" }
+        }
+      ]
+    },
+    "zens-pr-003": {
+      "id": "zens-pr-003",
+      "label": { "default": "Gerhard Weissenbacher" },
+      "media": ["zens-m-003"],
+      "relations": [{ "event": "zens-ev-004", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-002"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-maler", "label": { "default": "Maler" } },
+        {
+          "id": "occupation-kunstpädagoge",
+          "label": { "default": " Kunstpädagoge" }
+        }
+      ]
+    },
+    "zens-pr-004": {
+      "id": "zens-pr-004",
+      "label": { "default": "Francisco de Goya" },
+      "media": ["zens-m-004"],
+      "relations": [
+        { "event": "zens-ev-006", "role": "role-inspiring_person" },
+        { "event": "zens-ev-010", "role": "role-inspiring_person" },
+        { "event": "zens-ev-022", "role": "role-inspiring_person" },
+        { "event": "zens-ev-031", "role": "role-inspiring_person" },
+        { "event": "zens-ev-033", "role": "role-inspiring_person" },
+        { "event": "zens-ev-055", "role": "role-inspiring_person" },
+        { "event": "zens-ev-057", "role": "role-inspiring_person" },
+        { "event": "zens-ev-059", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-004"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-maler", "label": { "default": "Maler" } },
+        { "id": "occupation-grafiker", "label": { "default": " Grafiker" } }
+      ]
+    },
+    "zens-pr-005": {
+      "id": "zens-pr-005",
+      "label": { "default": "Franz Elsner" },
+      "relations": [{ "event": "zens-ev-010", "role": "role-teacher" }],
+      "kind": "person",
+      "biographies": ["zens-bio-005"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-maler", "label": { "default": "Maler" } }
+      ]
+    },
+    "zens-pr-006": {
+      "id": "zens-pr-006",
+      "label": { "default": "Walter Stach" },
+      "media": ["zens-m-005"],
+      "relations": [
+        { "event": "zens-ev-015", "role": "role-project_partner" },
+        { "event": "zens-ev-016", "role": "role-project_partner" },
+        { "event": "zens-ev-020", "role": "role-project_partner" },
+        { "event": "zens-ev-034", "role": "role-project_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-006"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-künstler", "label": { "default": "Künstler" } },
+        { "id": "occupation-autor", "label": { "default": " Autor" } }
+      ]
+    },
+    "zens-pr-007": {
+      "id": "zens-pr-007",
+      "label": { "default": "Herbert Link" },
+      "media": ["zens-m-006"],
+      "relations": [
+        { "event": "zens-ev-017", "role": "role-project_partner" },
+        { "event": "zens-ev-023", "role": "role-project_partner" },
+        { "event": "zens-ev-024", "role": "role-project_partner" },
+        { "event": "zens-ev-027", "role": "role-project_partner" },
+        { "event": "zens-ev-054", "role": "role-project_partner" },
+        { "event": "zens-ev-063", "role": "role-project_partner" },
+        { "event": "zens-ev-064", "role": "role-project_partner" },
+        { "event": "zens-ev-065", "role": "role-project_partner" },
+        { "event": "zens-ev-068", "role": "role-project_partner" },
+        { "event": "zens-ev-069", "role": "role-project_partner" },
+        { "event": "zens-ev-075", "role": "role-project_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-007"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-autor", "label": { "default": "Autor" } },
+        { "id": "occupation-regisseur", "label": { "default": " Regisseur" } },
+        {
+          "id": "occupation-medienpädagoge",
+          "label": { "default": " Medienpädagoge" }
+        }
+      ]
+    },
+    "zens-pr-008": {
+      "id": "zens-pr-008",
+      "label": { "default": "Robert Polak" },
+      "media": ["zens-m-007"],
+      "relations": [
+        { "event": "zens-ev-017", "role": "role-project_partner" },
+        { "event": "zens-ev-023", "role": "role-project_partner" },
+        { "event": "zens-ev-024", "role": "role-project_partner" },
+        { "event": "zens-ev-027", "role": "role-project_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-008"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-drehbuchautor",
+          "label": { "default": "Drehbuchautor" }
+        },
+        { "id": "occupation-regisseur", "label": { "default": " Regisseur" } }
+      ]
+    },
+    "zens-pr-009": {
+      "id": "zens-pr-009",
+      "label": { "default": "Franz Schubert" },
+      "media": ["zens-m-016"],
+      "relations": [
+        { "event": "zens-ev-037", "role": "role-inspiring_person" },
+        { "event": "zens-ev-054", "role": "role-inspiring_person" },
+        { "event": "zens-ev-068", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-009"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-komponist", "label": { "default": "Komponist" } }
+      ]
+    },
+    "zens-pr-010": {
+      "id": "zens-pr-010",
+      "label": { "default": "Jakob Hiebeler" },
+      "media": ["zens-m-017"],
+      "relations": [
+        { "event": "zens-ev-038", "role": "role-inspiring_person" },
+        { "event": "zens-ev-044", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-010"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-maler", "label": { "default": "Maler" } }
+      ]
+    },
+    "zens-pr-011": {
+      "id": "zens-pr-011",
+      "label": { "default": "Ludwig van Beethoven" },
+      "media": ["zens-m-034"],
+      "relations": [
+        { "event": "zens-ev-023", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-011"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-komponist", "label": { "default": "Komponist" } },
+        { "id": "occupation-pianist", "label": { "default": " Pianist" } }
+      ]
+    },
+    "zens-pr-012": {
+      "id": "zens-pr-012",
+      "label": { "default": "Peter Kasperak" },
+      "relations": [
+        { "event": "zens-ev-033", "role": "role-projekt_partner" },
+        { "event": "zens-ev-039", "role": "role-projekt_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-012"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-regisseur", "label": { "default": "Regisseur" } }
+      ]
+    },
+    "zens-pr-013": {
+      "id": "zens-pr-013",
+      "label": { "default": "Gustav W. Trampitsch" },
+      "media": ["zens-m-041"],
+      "relations": [
+        { "event": "zens-ev-039", "role": "role-projekt_partner" },
+        { "event": "zens-ev-059", "role": "role-project_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-013"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-regisseur", "label": { "default": "Regisseur" } }
+      ]
+    },
+    "zens-pr-014": {
+      "id": "zens-pr-014",
+      "label": { "default": "Helmut Sautner" },
+      "relations": [{ "event": "zens-ev-040", "role": "role-projekt_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-014"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "zens-pr-015": {
+      "id": "zens-pr-015",
+      "label": { "default": "Rainer Bischof" },
+      "media": ["zens-m-043"],
+      "relations": [{ "event": "zens-ev-044", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-015"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-komponist", "label": { "default": "Komponist" } },
+        {
+          "id": "occupation-musikmanager",
+          "label": { "default": " Musikmanager" }
+        }
+      ]
+    },
+    "zens-pr-016": {
+      "id": "zens-pr-016",
+      "label": { "default": "Hugo Distler" },
+      "media": ["zens-m-045"],
+      "relations": [
+        { "event": "zens-ev-049", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-016"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-komponist", "label": { "default": "Komponist" } },
+        {
+          "id": "occupation-kirchenmusiker",
+          "label": { "default": " Kirchenmusiker" }
+        }
+      ]
+    },
+    "zens-pr-017": {
+      "id": "zens-pr-017",
+      "label": { "default": "Bernt Notke" },
+      "media": ["zens-m-051"],
+      "relations": [
+        { "event": "zens-ev-052", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-017"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-maler", "label": { "default": "Maler" } },
+        { "id": "occupation-bildhauer", "label": { "default": " Bildhauer" } }
+      ]
+    },
+    "zens-pr-018": {
+      "id": "zens-pr-018",
+      "label": { "default": "Erwin Ortner" },
+      "media": ["zens-m-053"],
+      "relations": [{ "event": "zens-ev-054", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-018"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-chorleiter", "label": { "default": "Chorleiter" } },
+        { "id": "occupation-dirigent", "label": { "default": " Dirigent" } }
+      ]
+    },
+    "zens-pr-019": {
+      "id": "zens-pr-019",
+      "label": { "default": "Johann Wolfgang von Goethe" },
+      "media": ["zens-m-055"],
+      "relations": [
+        { "event": "zens-ev-054", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-019"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-dichter", "label": { "default": "Dichter" } },
+        { "id": "occupation-politiker", "label": { "default": " Politiker" } },
+        {
+          "id": "occupation-naturforscher",
+          "label": { "default": " Naturforscher" }
+        }
+      ]
+    },
+    "zens-pr-020": {
+      "id": "zens-pr-020",
+      "label": { "default": "Martín Zapater y Clavería" },
+      "media": ["zens-m-058"],
+      "relations": [
+        { "event": "zens-ev-055", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-020"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-kaufmann", "label": { "default": "Kaufmann" } }
+      ]
+    },
+    "zens-pr-021": {
+      "id": "zens-pr-021",
+      "label": { "default": "Johannes Scheer" },
+      "media": ["zens-m-061"],
+      "relations": [
+        { "event": "zens-ev-062", "role": "role-project_partner" },
+        { "event": "zens-ev-067", "role": "role-project_partner" },
+        { "event": "zens-ev-073", "role": "role-project_partner" },
+        { "event": "zens-ev-079", "role": "role-project_partner" },
+        { "event": "zens-ev-083", "role": "role-project_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-021"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-grafikkenner",
+          "label": { "default": "Grafikkenner" }
+        }
+      ]
+    },
+    "zens-pr-022": {
+      "id": "zens-pr-022",
+      "label": { "default": "Nikolaus Kratzer" },
+      "media": ["zens-m-064"],
+      "relations": [{ "event": "zens-ev-085", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-022"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-kunsthistoriker",
+          "label": { "default": "Kunsthistoriker" }
+        }
+      ]
+    },
+    "zens-pr-023": {
+      "id": "zens-pr-023",
+      "label": { "default": "Gerda Zens" },
+      "media": ["zens-m-065"],
+      "relations": [{ "event": "zens-ev-083", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-023"],
+      "gender": { "id": "female", "label": { "default": "female" } },
+      "occupations": [
+        { "id": "occupation-pianistin", "label": { "default": "Pianistin" } }
+      ]
+    },
+    "zens-pr-024": {
+      "id": "zens-pr-024",
+      "label": { "default": "E. T. A. Hoffmann" },
+      "media": ["zens-m-068"],
+      "relations": [
+        { "event": "zens-ev-063", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-024"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-schriftsteller",
+          "label": { "default": "Schriftsteller" }
+        },
+        { "id": "occupation-jurist", "label": { "default": " Jurist" } },
+        { "id": "occupation-komponist", "label": { "default": " Komponist" } }
+      ]
+    },
+    "zens-pr-025": {
+      "id": "zens-pr-025",
+      "label": { "default": "Alfred Jarry" },
+      "media": ["zens-m-071"],
+      "relations": [
+        { "event": "zens-ev-069", "role": "role-inspiring_person" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-025"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-schriftsteller",
+          "label": { "default": "Schriftsteller" }
+        }
+      ]
+    },
+    "zens-pr-026": {
+      "id": "zens-pr-026",
+      "label": { "default": "Hans Dieter Maringer" },
+      "relations": [
+        { "event": "zens-ev-071", "role": "role-project_partner" },
+        { "event": "zens-ev-078", "role": "role-project_partner" }
+      ],
+      "kind": "person",
+      "biographies": ["zens-bio-026"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-autor", "label": { "default": "Autor" } },
+        { "id": "occupation-pädagoge", "label": { "default": " Pädagoge" } }
+      ]
+    },
+    "zens-pr-027": {
+      "id": "zens-pr-027",
+      "label": { "default": "Johann Winkler" },
+      "relations": [{ "event": "zens-ev-074", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-027"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-kunstexperte",
+          "label": { "default": "Kunstexperte" }
+        }
+      ]
+    },
+    "zens-pr-028": {
+      "id": "zens-pr-028",
+      "label": { "default": "Stefan Nebehay" },
+      "media": ["zens-m-081"],
+      "relations": [{ "event": "zens-ev-076", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-028"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-antiquar", "label": { "default": "Antiquar" } },
+        { "id": "occupation-autor", "label": { "default": " Autor" } }
+      ]
+    },
+    "zens-pr-029": {
+      "id": "zens-pr-029",
+      "label": { "default": "Gernot Friedel" },
+      "media": ["zens-m-83"],
+      "relations": [{ "event": "zens-ev-077", "role": "role-project_partner" }],
+      "kind": "person",
+      "biographies": ["zens-bio-029"],
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-regisseur", "label": { "default": "Regisseur" } },
+        { "id": "occupation-autor", "label": { "default": " Autor" } }
+      ]
+    },
     "zens-pl-001": {
       "id": "zens-pl-001",
       "label": { "default": "Himberg (near Vienna)" },
@@ -2572,7 +3130,7 @@
     {
       "id": "zens-m-020",
       "label": { "default": "Zens' paintings in Brunn am Gebirge" },
-      "description": "\t\r\nFries in der Friedhofskapelle in Brunn am Gebirge. Öl und Acryl, 1999/2000.",
+      "description": "\t\nFries in der Friedhofskapelle in Brunn am Gebirge. Öl und Acryl, 1999/2000.",
       "attribution": "https://jimdo-storage.freetls.fastly.net/image/401865937/7180f187-cbfa-45e5-88cf-c4dfcc2a2506.jpg",
       "url": "https://jimdo-storage.freetls.fastly.net/image/401865937/7180f187-cbfa-45e5-88cf-c4dfcc2a2506.jpg",
       "kind": "image"
@@ -3367,6 +3925,66 @@
         "label": { "default": "Landessammlungen" }
       }
     ],
+    "occupation": [
+      { "id": "occupation-künstler", "label": { "default": "Künstler" } },
+      {
+        "id": "occupation-kunstpädagoge",
+        "label": { "default": "Kunstpädagoge" }
+      },
+      { "id": "occupation-maler", "label": { "default": "Maler" } },
+      { "id": "occupation-grafiker", "label": { "default": "Grafiker" } },
+      {
+        "id": "occupation-schriftsteller",
+        "label": { "default": "Schriftsteller" }
+      },
+      { "id": "occupation-autor", "label": { "default": "Autor" } },
+      { "id": "occupation-regisseur", "label": { "default": "Regisseur" } },
+      {
+        "id": "occupation-medienpädagoge",
+        "label": { "default": "Medienpädagoge" }
+      },
+      {
+        "id": "occupation-drehbuchautor",
+        "label": { "default": "Drehbuchautor" }
+      },
+      { "id": "occupation-komponist", "label": { "default": "Komponist" } },
+      { "id": "occupation-pianist", "label": { "default": "Pianist" } },
+      { "id": "occupation-architekt", "label": { "default": "Architekt" } },
+      {
+        "id": "occupation-musikmanager",
+        "label": { "default": "Musikmanager" }
+      },
+      {
+        "id": "occupation-kirchenmusiker",
+        "label": { "default": "Kirchenmusiker" }
+      },
+      { "id": "occupation-bildhauer", "label": { "default": "Bildhauer" } },
+      { "id": "occupation-chorleiter", "label": { "default": "Chorleiter" } },
+      { "id": "occupation-dirigent", "label": { "default": "Dirigent" } },
+      { "id": "occupation-dichter", "label": { "default": "Dichter" } },
+      { "id": "occupation-politiker", "label": { "default": "Politiker" } },
+      {
+        "id": "occupation-naturforscher",
+        "label": { "default": "Naturforscher" }
+      },
+      { "id": "occupation-kaufmann", "label": { "default": "Kaufmann" } },
+      {
+        "id": "occupation-grafikkenner",
+        "label": { "default": "Grafikkenner" }
+      },
+      {
+        "id": "occupation-kunsthistoriker",
+        "label": { "default": "Kunsthistoriker" }
+      },
+      { "id": "occupation-pianistin", "label": { "default": "Pianistin" } },
+      { "id": "occupation-jurist", "label": { "default": "Jurist" } },
+      { "id": "occupation-pädagoge", "label": { "default": "Pädagoge" } },
+      {
+        "id": "occupation-kunstexperte",
+        "label": { "default": "Kunstexperte" }
+      },
+      { "id": "occupation-antiquar", "label": { "default": "Antiquar" } }
+    ],
     "place-type": [
       { "id": "place-type-city", "label": { "default": "city" } },
       { "id": "place-type-place", "label": { "default": "place" } }
@@ -3425,578 +4043,7 @@
       { "id": "role-donation", "label": { "default": "donation" } }
     ]
   },
-  "unmappedEntries": [
-    {
-      "id": "zens-pr-001",
-      "label": "Herwig Zens",
-      "media": "zens-m-001",
-      "gender": "male",
-      "occupations": "Künstler; Kunstpädagoge",
-      "biographies": "zens-bio-001",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 2,
-      "error": "validation error for entity in row: 2 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-002",
-      "label": "Oskar Kokoschka",
-      "media": "zens-m-002",
-      "gender": "male",
-      "occupations": "Maler; Grafiker; Schriftsteller",
-      "biographies": "zens-bio-003",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 3,
-      "error": "validation error for entity in row: 3 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "2": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-003",
-      "label": "Gerhard Weissenbacher",
-      "media": "zens-m-003",
-      "gender": "male",
-      "occupations": "Maler; Kunstpädagoge",
-      "biographies": "zens-bio-002",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 4,
-      "error": "validation error for entity in row: 4 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-004",
-      "label": "Francisco de Goya",
-      "media": "zens-m-004",
-      "gender": "male",
-      "occupations": "Maler; Grafiker",
-      "biographies": "zens-bio-004",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 5,
-      "error": "validation error for entity in row: 5 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-005",
-      "label": "Franz Elsner",
-      "gender": "male",
-      "occupations": "Maler",
-      "biographies": "zens-bio-005",
-      "Interne Anmerkungen": "Anm. Gemaltes Selbstporträt im Belvedere ist nicht frei verfügbar und hat keinen Jpg link -- https://sammlung.belvedere.at/people/427/franz-elsner -- Auf Wikipedia sind 2 werke von ihm eingestellt - https://de.wikipedia.org/wiki/Franz_Elsner_(Maler) ",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 6,
-      "error": "validation error for entity in row: 6 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-006",
-      "label": "Walter Stach",
-      "media": "zens-m-005",
-      "gender": "male",
-      "occupations": "Künstler; Autor",
-      "biographies": "zens-bio-006",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 7,
-      "error": "validation error for entity in row: 7 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-007",
-      "label": "Herbert Link",
-      "media": "zens-m-006",
-      "gender": "male",
-      "occupations": "Autor; Regisseur; Medienpädagoge",
-      "biographies": "zens-bio-007",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 8,
-      "error": "validation error for entity in row: 8 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "2": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-008",
-      "label": "Robert Polak",
-      "media": "zens-m-007",
-      "gender": "male",
-      "occupations": "Drehbuchautor; Regisseur",
-      "biographies": "zens-bio-008",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 9,
-      "error": "validation error for entity in row: 9 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-009",
-      "label": "Franz Schubert",
-      "media": "zens-m-016",
-      "gender": "male",
-      "occupations": "Komponist",
-      "biographies": "zens-bio-009",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 10,
-      "error": "validation error for entity in row: 10 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-010",
-      "label": "Jakob Hiebeler",
-      "media": "zens-m-017",
-      "gender": "male",
-      "occupations": "Maler",
-      "biographies": "zens-bio-010",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 11,
-      "error": "validation error for entity in row: 11 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-011",
-      "label": "Ludwig van Beethoven",
-      "media": "zens-m-034",
-      "gender": "male",
-      "occupations": "Komponist; Pianist",
-      "biographies": "zens-bio-011",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 12,
-      "error": "validation error for entity in row: 12 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-012",
-      "label": "Peter Kasperak",
-      "gender": "male",
-      "occupations": "Regisseur",
-      "biographies": "zens-bio-012",
-      "Interne Anmerkungen": "Er hat anscheinend viel für das TV gearbeitet.",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 13,
-      "error": "validation error for entity in row: 13 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-013",
-      "label": "Gustav W. Trampitsch",
-      "media": "zens-m-041",
-      "gender": "male",
-      "occupations": "Regisseur",
-      "biographies": "zens-bio-013",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 14,
-      "error": "validation error for entity in row: 14 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-014",
-      "label": "Helmut Sautner",
-      "gender": "male",
-      "occupations": "Architekt",
-      "biographies": "zens-bio-014",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 15,
-      "error": "validation error for entity in row: 15 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-015",
-      "label": "Rainer Bischof",
-      "media": "zens-m-043",
-      "gender": "male",
-      "occupations": "Komponist; Musikmanager",
-      "biographies": "zens-bio-015",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 16,
-      "error": "validation error for entity in row: 16 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-016",
-      "label": "Hugo Distler",
-      "media": "zens-m-045",
-      "gender": "male",
-      "occupations": "Komponist; Kirchenmusiker",
-      "biographies": "zens-bio-016",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 17,
-      "error": "validation error for entity in row: 17 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-017",
-      "label": "Bernt Notke",
-      "media": "zens-m-051",
-      "gender": "male",
-      "occupations": "Maler; Bildhauer",
-      "biographies": "zens-bio-017",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 18,
-      "error": "validation error for entity in row: 18 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-018",
-      "label": "Erwin Ortner",
-      "media": "zens-m-053",
-      "gender": "male",
-      "occupations": "Chorleiter; Dirigent",
-      "biographies": "zens-bio-018",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 19,
-      "error": "validation error for entity in row: 19 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-019",
-      "label": "Johann Wolfgang von Goethe",
-      "media": "zens-m-055",
-      "gender": "male",
-      "occupations": "Dichter; Politiker; Naturforscher",
-      "biographies": "zens-bio-019",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 20,
-      "error": "validation error for entity in row: 20 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "2": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-020",
-      "label": "Martín Zapater y Clavería",
-      "media": "zens-m-058",
-      "gender": "male",
-      "occupations": "Kaufmann",
-      "biographies": "zens-bio-020",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 21,
-      "error": "validation error for entity in row: 21 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-021",
-      "label": "Johannes Scheer",
-      "media": "zens-m-061",
-      "gender": "male",
-      "occupations": "Grafikkenner",
-      "biographies": "zens-bio-021",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 22,
-      "error": "validation error for entity in row: 22 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-022",
-      "label": "Nikolaus Kratzer",
-      "media": "zens-m-064",
-      "gender": "male",
-      "occupations": "Kunsthistoriker",
-      "biographies": "zens-bio-022",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 23,
-      "error": "validation error for entity in row: 23 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-023",
-      "label": "Gerda Zens",
-      "media": "zens-m-065",
-      "gender": "female",
-      "occupations": "Pianistin",
-      "biographies": "zens-bio-023",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 24,
-      "error": "validation error for entity in row: 24 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-024",
-      "label": "E. T. A. Hoffmann",
-      "media": "zens-m-068",
-      "gender": "male",
-      "occupations": "Schriftsteller; Jurist; Komponist",
-      "biographies": "zens-bio-024",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 25,
-      "error": "validation error for entity in row: 25 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "2": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-025",
-      "label": "Alfred Jarry",
-      "media": "zens-m-071",
-      "gender": "male",
-      "occupations": "Schriftsteller",
-      "biographies": "zens-bio-025",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 26,
-      "error": "validation error for entity in row: 26 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-026",
-      "label": "Hans Dieter Maringer",
-      "gender": "male",
-      "occupations": "Autor; Pädagoge",
-      "biographies": "zens-bio-026",
-      "Interne Anmerkungen": "Foto ggf. hier https://www.meinbezirk.at/linz/c-lokales/ein-totentanz_a374403 -- https://www.meinbezirk.at/linz/c-leute/vorweihnachtliche-feier-mit-lesung-und-musikalischer-umrahmung_a2237498#gallery=default&pid=10961761",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 27,
-      "error": "validation error for entity in row: 27 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-027",
-      "label": "Johann Winkler",
-      "gender": "male",
-      "occupations": "Kunstexperte",
-      "biographies": "zens-bio-027",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 28,
-      "error": "validation error for entity in row: 28 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-028",
-      "label": "Stefan Nebehay",
-      "media": "zens-m-081",
-      "gender": "male",
-      "occupations": "Antiquar; Autor",
-      "biographies": "zens-bio-028",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 29,
-      "error": "validation error for entity in row: 29 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "zens-pr-029",
-      "label": "Gernot Friedel",
-      "media": "zens-m-83",
-      "gender": "male",
-      "occupations": "Regisseur; Autor",
-      "biographies": "zens-bio-029",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 30,
-      "error": "validation error for entity in row: 30 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    }
-  ],
+  "unmappedEntries": [],
   "collections": {
     "all": {
       "label": "zens",
@@ -4081,6 +4128,35 @@
         "zens-gr-022",
         "zens-gr-023",
         "zens-gr-024",
+        "zens-pr-001",
+        "zens-pr-002",
+        "zens-pr-003",
+        "zens-pr-004",
+        "zens-pr-005",
+        "zens-pr-006",
+        "zens-pr-007",
+        "zens-pr-008",
+        "zens-pr-009",
+        "zens-pr-010",
+        "zens-pr-011",
+        "zens-pr-012",
+        "zens-pr-013",
+        "zens-pr-014",
+        "zens-pr-015",
+        "zens-pr-016",
+        "zens-pr-017",
+        "zens-pr-018",
+        "zens-pr-019",
+        "zens-pr-020",
+        "zens-pr-021",
+        "zens-pr-022",
+        "zens-pr-023",
+        "zens-pr-024",
+        "zens-pr-025",
+        "zens-pr-026",
+        "zens-pr-027",
+        "zens-pr-028",
+        "zens-pr-029",
         "zens-pl-001",
         "zens-pl-002",
         "zens-pl-003",
@@ -4519,6 +4595,35 @@
         "zens-gr-022",
         "zens-gr-023",
         "zens-gr-024",
+        "zens-pr-001",
+        "zens-pr-002",
+        "zens-pr-003",
+        "zens-pr-004",
+        "zens-pr-005",
+        "zens-pr-006",
+        "zens-pr-007",
+        "zens-pr-008",
+        "zens-pr-009",
+        "zens-pr-010",
+        "zens-pr-011",
+        "zens-pr-012",
+        "zens-pr-013",
+        "zens-pr-014",
+        "zens-pr-015",
+        "zens-pr-016",
+        "zens-pr-017",
+        "zens-pr-018",
+        "zens-pr-019",
+        "zens-pr-020",
+        "zens-pr-021",
+        "zens-pr-022",
+        "zens-pr-023",
+        "zens-pr-024",
+        "zens-pr-025",
+        "zens-pr-026",
+        "zens-pr-027",
+        "zens-pr-028",
+        "zens-pr-029",
         "zens-pl-001",
         "zens-pl-002",
         "zens-pl-003",

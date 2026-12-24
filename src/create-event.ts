@@ -1,15 +1,11 @@
 import type {
     Entity,
-    EntityRelationRole,
     EventEntityRelation,
     Event,
-    InternationalizedLabel,
-    VocabularyEntry,
 } from "@intavia/api-client";
 import { eventTargetProps } from "./config";
 import { eventPropertyMappers } from "./data-mappers";
 import type { UnmappedProps, VocabularyIdAndEntry } from "./types";
-import { Buffer } from "buffer";
 
 interface CreateEventReturn {
     event: Event;
@@ -145,7 +141,6 @@ export function createEventEntityRelation(
 
     const isUpstream =
         base64regex.test(base64candidate) && atob(base64candidate).startsWith("http");
-    // Buffer.from(base64candidate, "base64").toString("utf-8").startsWith("http");
 
     const result: CreateEventEntityRelationReturn = {};
 

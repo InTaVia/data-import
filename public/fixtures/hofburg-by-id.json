@@ -1816,6 +1816,448 @@
         "label": { "default": "institution" }
       }
     },
+    "hofburg-P01": {
+      "id": "hofburg-P01",
+      "label": { "default": "Aman, Johann" },
+      "source": {
+        "citation": "https://biographien.ac.at/ID-0.3020276-1;https://www.architektenlexikon.at/de/1185.htm"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1404630"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/135708885" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/90455" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE01", "role": "role-born_person" },
+        { "event": "hofburg-PE02", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE01", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE05", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE06", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE07", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE08", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE09", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE10", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE11", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE17", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE18", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE19", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE21", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P02": {
+      "id": "hofburg-P02",
+      "label": { "default": "Anonym" },
+      "relations": [
+        { "event": "hofburg-ODE02", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "unknown", "label": { "default": "unknown" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P03": {
+      "id": "hofburg-P03",
+      "label": { "default": "Fischer von Erlach, Joseph Emanuel" },
+      "source": {
+        "citation": "https://de.wikisource.org/wiki/BLK%C3%96:Fischer_von_Erlach,_Joseph_Emanuel_Freiherr"
+      },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q84588" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118683721" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE05", "role": "role-born_person" },
+        { "event": "hofburg-PE06", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE03", "role": "role-architect" },
+        { "event": "hofburg-OBE05", "role": "role-architect" },
+        { "event": "hofburg-OBE07", "role": "role-architect" },
+        { "event": "hofburg-OBE08", "role": "role-architect" },
+        { "event": "hofburg-OBE10", "role": "role-architect" },
+        { "event": "hofburg-OBE13", "role": "role-architect" },
+        { "event": "hofburg-OBE14", "role": "role-architect" },
+        { "event": "hofburg-OBE15", "role": "role-architect" },
+        { "event": "hofburg-OBE16", "role": "role-architect" },
+        { "event": "hofburg-OBE17", "role": "role-architect" },
+        { "event": "hofburg-OBE18", "role": "role-architect" },
+        { "event": "hofburg-OBE19", "role": "role-architect" },
+        { "event": "hofburg-ODE03", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE20", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P04": {
+      "id": "hofburg-P04",
+      "label": { "default": "Remy, Ludwig Gabriel von" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3046484-1" },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1874423"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/116437618" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/46185" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE07", "role": "role-born_person" },
+        { "event": "hofburg-PE08", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE04", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE16", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P05": {
+      "id": "hofburg-P05",
+      "label": { "default": "Höhenrieder Johann" },
+      "relations": [
+        { "event": "hofburg-ODE12", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P06": {
+      "id": "hofburg-P06",
+      "label": { "default": "Hetzendorf von Hohenberg, Johann Ferdinand" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3028408-1" },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1693429"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118774743" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/77983" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE11", "role": "role-born_person" },
+        { "event": "hofburg-PE12", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE13", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE23", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE24", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE25", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE26", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P07": {
+      "id": "hofburg-P07",
+      "label": { "default": "Montoyer, Louis de" },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q327170" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/129233307" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE13", "role": "role-born_person" },
+        { "event": "hofburg-PE14", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE14", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P08": {
+      "id": "hofburg-P08",
+      "label": { "default": "Ortner, Anton" },
+      "source": { "citation": "https://www.architektenlexikon.at/de/1201.htm" },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q98684057"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/1117818292" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE15", "role": "role-born_person" },
+        { "event": "hofburg-PE16", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE15", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-zeichner", "label": { "default": "Zeichner" } }
+      ]
+    },
+    "hofburg-P09": {
+      "id": "hofburg-P09",
+      "label": { "default": "Gfall, Johann" },
+      "source": {
+        "citation": "https://de.wikisource.org/wiki/BLK%C3%96:Gfall,_Anton"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q94619379"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/129111554" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE17", "role": "role-born_person" },
+        { "event": "hofburg-PE18", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE22", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P10": {
+      "id": "hofburg-P10",
+      "label": { "default": "Jadot, Jean Nicolas" },
+      "source": {
+        "citation": "https://de.wikisource.org/wiki/BLK%C3%96:Jadot_Baron_de_Ville-Issey,_Johann_Niklas_von"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1685720"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/129197785" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE19", "role": "role-born_person" },
+        { "event": "hofburg-PE20", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE22", "role": "role-architect" },
+        { "event": "hofburg-ODE27", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE28", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE29", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE30", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE31", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE32", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE33", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE34", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE35", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE36", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE37", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE38", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE39", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE40", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE41", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE42", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE46", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE47", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE48", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE49", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P11": {
+      "id": "hofburg-P11",
+      "label": { "default": "Hildebrandt, Johann Lucas von" },
+      "source": {
+        "citation": "https://de.wikisource.org/wiki/BLK%C3%96:Hildebrand,_Johann_Lucas_von"
+      },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q84507" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118550950" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE21", "role": "role-born_person" },
+        { "event": "hofburg-PE22", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE02", "role": "role-architect" },
+        { "event": "hofburg-OBE04", "role": "role-architect" },
+        { "event": "hofburg-OBE06", "role": "role-architect" },
+        { "event": "hofburg-OBE09", "role": "role-architect" },
+        { "event": "hofburg-OBE11", "role": "role-architect" },
+        { "event": "hofburg-ODE43", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE44", "role": "role-producing_artist" },
+        { "event": "hofburg-ODE45", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P12": {
+      "id": "hofburg-P12",
+      "label": { "default": "Kirschner, Ferdinand von" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3033844-1" },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q88297" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/1013623398" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/92264" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE23", "role": "role-born_person" },
+        { "event": "hofburg-PE24", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE28", "role": "role-architect" },
+        { "event": "hofburg-OBE30", "role": "role-commission_member" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P13": {
+      "id": "hofburg-P13",
+      "label": { "default": "Hasenauer, Carl von" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3033844-1" },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q84541" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118546597" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/92211" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE25", "role": "role-born_person" },
+        { "event": "hofburg-PE26", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE29", "role": "role-architect" },
+        { "event": "hofburg-OBE30", "role": "role-commission_member" },
+        { "event": "hofburg-OBE32", "role": "role-architect" },
+        { "event": "hofburg-ODE50", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P14": {
+      "id": "hofburg-P14",
+      "label": { "default": "Schmidt, Friedrich Frh. von" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3055248-1" },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q77431" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118608770" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/40649" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE27", "role": "role-born_person" },
+        { "event": "hofburg-PE28", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architekt", "label": { "default": "Architekt" } }
+      ]
+    },
+    "hofburg-P15": {
+      "id": "hofburg-P15",
+      "label": { "default": "Salomon, Kleiner" },
+      "source": {
+        "citation": "https://de.wikisource.org/wiki/BLK%C3%96:Kleiner,_Salomon"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2215015"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118723464" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE29", "role": "role-born_person" },
+        { "event": "hofburg-PE30", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE14", "role": "role-artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-zeichner", "label": { "default": "Zeichner" } }
+      ]
+    },
+    "hofburg-P16": {
+      "id": "hofburg-P16",
+      "label": { "default": "Semper, Gottfried" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3050652-1" },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q61342" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118613154" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/34921" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE31", "role": "role-born_person" },
+        { "event": "hofburg-PE32", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE50", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-künstler", "label": { "default": "Künstler" } }
+      ]
+    },
+    "hofburg-P18": {
+      "id": "hofburg-P18",
+      "label": { "default": "Karl VI" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Karl_VI."
+      },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q150665" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118560107" }
+      ],
+      "relations": [
+        { "event": "hofburg-CHE29", "role": "role-commissioner" },
+        { "event": "hofburg-CHE30", "role": "role-commissioner" },
+        { "event": "hofburg-CHE31", "role": "role-commissioner" },
+        { "event": "hofburg-CHE32", "role": "role-commissioner" },
+        { "event": "hofburg-CHE33", "role": "role-commissioner" },
+        { "event": "hofburg-PE33", "role": "role-born_person" },
+        { "event": "hofburg-PE34", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE01", "role": "role-commissioner" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P19": {
+      "id": "hofburg-P19",
+      "label": { "default": "Franz Joseph I" },
+      "source": {
+        "citation": "https://biographien.ac.at/ID-0.3024398-1;https://www.geschichtewiki.wien.gv.at/Franz_Joseph_I."
+      },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q51056" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118535013" }
+      ],
+      "relations": [
+        { "event": "hofburg-CHE58", "role": "role-commissioner" },
+        { "event": "hofburg-CHE72", "role": "role-commissioner" },
+        { "event": "hofburg-CHE73", "role": "role-commissioner" },
+        { "event": "hofburg-CHE74", "role": "role-commissioner" },
+        { "event": "hofburg-CHE75", "role": "role-commissioner" },
+        { "event": "hofburg-PE35", "role": "role-born_person" },
+        { "event": "hofburg-PE36", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE23", "role": "role-commissioner" },
+        { "event": "hofburg-OBE25b", "role": "role-approver" },
+        { "event": "hofburg-OBE31", "role": "role-approver" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
     "hofburg-P20": {
       "id": "hofburg-P20",
       "label": { "default": "Gudenus, Gabriel Baron von" },
@@ -1825,6 +2267,362 @@
       ],
       "kind": "person",
       "gender": { "id": "male", "label": { "default": "male" } }
+    },
+    "hofburg-P21": {
+      "id": "hofburg-P21",
+      "label": { "default": "Schönborn, Conrad Adolph von" },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59653363"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/120172356" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE39", "role": "role-born_person" },
+        { "event": "hofburg-PE40", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE04", "role": "role-commissioner" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-imperial_vice_chancellor",
+          "label": { "default": "imperial vice chancellor" }
+        }
+      ]
+    },
+    "hofburg-P22": {
+      "id": "hofburg-P22",
+      "label": { "default": "Neumann, Balthasar" },
+      "source": {
+        "citation": "https://de.wikipedia.org/wiki/Balthasar_Neumann"
+      },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q61349" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118587269" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE41", "role": "role-born_person" },
+        { "event": "hofburg-PE42", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE21", "role": "role-architect" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architect", "label": { "default": "architect" } }
+      ]
+    },
+    "hofburg-P23": {
+      "id": "hofburg-P23",
+      "label": { "default": "Hohenlohe-Schillingfürst, Konstantin Prinz von" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3026608-1" },
+      "linkedIds": [
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/76850" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE43", "role": "role-born_person" },
+        { "event": "hofburg-PE44", "role": "role-deceased_person" },
+        {
+          "event": "hofburg-OBE24",
+          "role": "role-leading_court_staff_(obersthofmeister)"
+        },
+        { "event": "hofburg-OBE25a", "role": "role-proposer" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-obersthofmeister/head_of_the_court_household",
+          "label": { "default": "Obersthofmeister/head of the court household" }
+        }
+      ]
+    },
+    "hofburg-P24": {
+      "id": "hofburg-P24",
+      "label": { "default": "Lasser von Zollheim, Joseph Baron von" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3035886-1" },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1705115"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/136320465" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/64728" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE45", "role": "role-born_person" },
+        { "event": "hofburg-PE46", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE25a", "role": "role-proposer" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-politician_and_lawyer",
+          "label": { "default": "politician and lawyer" }
+        }
+      ]
+    },
+    "hofburg-P25": {
+      "id": "hofburg-P25",
+      "label": { "default": "Koechlin, Karl" },
+      "source": { "citation": "https://biographien.ac.at/ID-0.3030414-1" },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55907923"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/1013663128" },
+        { "label": "APIS", "url": "https://apis.acdh.oeaw.ac.at/entity/70018" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE47", "role": "role-born_person" },
+        { "event": "hofburg-PE48", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        {
+          "id": "occupation-architect_and_minister",
+          "label": { "default": "architect and minister" }
+        }
+      ]
+    },
+    "hofburg-P26": {
+      "id": "hofburg-P26",
+      "label": { "default": "Boffrand, Germain" },
+      "source": {
+        "citation": "https://www.sueddeutscher-barock.ch/In-Meister/a-g/Boffrand_Germain.html"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1311013"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/123285852" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE49", "role": "role-born_person" },
+        { "event": "hofburg-PE50", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE10", "role": "role-builder" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-architect", "label": { "default": "architect" } }
+      ]
+    },
+    "hofburg-P27": {
+      "id": "hofburg-P27",
+      "label": { "default": "Mattielli, Lorenzo" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/index.php?title=Lorenzo_Mattielli&oldid=796772"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1455126"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/119286947" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE51", "role": "role-born_person" },
+        { "event": "hofburg-PE52", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE12", "role": "role-artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-sculptor", "label": { "default": "sculptor" } }
+      ]
+    },
+    "hofburg-P28": {
+      "id": "hofburg-P28",
+      "label": { "default": "Albrecht, Conrad Adolph von" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Conrad_Adolph_von_Albrecht"
+      },
+      "linkedIds": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59653363"
+        },
+        { "label": "GND", "url": "https://d-nb.info/gnd/120172356" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE53", "role": "role-born_person" },
+        { "event": "hofburg-PE54", "role": "role-deceased_person" },
+        { "event": "hofburg-OBE08", "role": "role-artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-scholar", "label": { "default": "scholar" } }
+      ]
+    },
+    "hofburg-P29": {
+      "id": "hofburg-P29",
+      "label": { "default": "Francis II/I" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Franz_II._(I.)"
+      },
+      "relations": [
+        { "event": "hofburg-CHE44", "role": "role-commissioner" },
+        { "event": "hofburg-CHE45", "role": "role-commissioner" },
+        { "event": "hofburg-PE55", "role": "role-born_person" },
+        { "event": "hofburg-PE56", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P31": {
+      "id": "hofburg-P31",
+      "label": { "default": "Leopold VI of Babenberg" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Leopold_VI."
+      },
+      "relations": [
+        { "event": "hofburg-CHE01", "role": "role-commissioner" },
+        { "event": "hofburg-PE57", "role": "role-born_person" },
+        { "event": "hofburg-PE58", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-duke", "label": { "default": "duke" } }
+      ]
+    },
+    "hofburg-P32": {
+      "id": "hofburg-P32",
+      "label": { "default": "Friedrich II of Babenberg" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Friedrich_II._der_Streitbare"
+      },
+      "relations": [
+        { "event": "hofburg-CHE01", "role": "role-commissioner" },
+        { "event": "hofburg-PE59", "role": "role-born_person" },
+        { "event": "hofburg-PE60", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-duke", "label": { "default": "duke" } }
+      ]
+    },
+    "hofburg-P33": {
+      "id": "hofburg-P33",
+      "label": { "default": "Ferdinand I" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Ferdinand_I._(Heiliges_R%C3%B6misches_Reich)"
+      },
+      "relations": [
+        { "event": "hofburg-CHE02", "role": "role-commissioner" },
+        { "event": "hofburg-CHE03", "role": "role-commissioner" },
+        { "event": "hofburg-CHE04", "role": "role-commissioner" },
+        { "event": "hofburg-CHE08", "role": "role-commissioner" },
+        { "event": "hofburg-PE61", "role": "role-born_person" },
+        { "event": "hofburg-PE62", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P34": {
+      "id": "hofburg-P34",
+      "label": { "default": "Rudolf II" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Rudolf_II."
+      },
+      "relations": [
+        { "event": "hofburg-CHE05", "role": "role-commissioner" },
+        { "event": "hofburg-PE63", "role": "role-born_person" },
+        { "event": "hofburg-PE64", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P35": {
+      "id": "hofburg-P35",
+      "label": { "default": "Maximilian II" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Maximilian_II."
+      },
+      "relations": [
+        { "event": "hofburg-CHE06", "role": "role-commissioner" },
+        { "event": "hofburg-PE65", "role": "role-born_person" },
+        { "event": "hofburg-PE66", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P36": {
+      "id": "hofburg-P36",
+      "label": { "default": "Ferdinand II" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Ferdinand_II._(Heiliges_R%C3%B6misches_Reich)"
+      },
+      "relations": [
+        { "event": "hofburg-CHE11", "role": "role-commissioner" },
+        { "event": "hofburg-CHE12", "role": "role-commissioner" },
+        { "event": "hofburg-CHE13", "role": "role-commissioner" },
+        { "event": "hofburg-PE67", "role": "role-born_person" },
+        { "event": "hofburg-PE68", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P37": {
+      "id": "hofburg-P37",
+      "label": { "default": "Leopold I" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Leopold_I."
+      },
+      "relations": [
+        { "event": "hofburg-CHE21", "role": "role-commissioner" },
+        { "event": "hofburg-PE69", "role": "role-born_person" },
+        { "event": "hofburg-PE70", "role": "role-deceased_person" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-emperor", "label": { "default": "emperor" } }
+      ]
+    },
+    "hofburg-P38": {
+      "id": "hofburg-P38",
+      "label": { "default": "Alt, Rudolf von" },
+      "source": {
+        "citation": "https://www.geschichtewiki.wien.gv.at/Rudolf_von_Alt"
+      },
+      "linkedIds": [
+        { "label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q638183" },
+        { "label": "GND", "url": "https://d-nb.info/gnd/118502204" }
+      ],
+      "relations": [
+        { "event": "hofburg-PE71", "role": "role-born_person" },
+        { "event": "hofburg-PE72", "role": "role-deceased_person" },
+        { "event": "hofburg-ODE51", "role": "role-producing_artist" }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-painter", "label": { "default": "painter" } }
+      ]
     },
     "hofburg-L01": {
       "id": "hofburg-L01",
@@ -5854,6 +6652,33 @@
       { "id": "group-type-institution", "label": { "default": "institution" } },
       { "id": "group-type-museum", "label": { "default": "museum" } }
     ],
+    "occupation": [
+      { "id": "occupation-architekt", "label": { "default": "Architekt" } },
+      { "id": "occupation-zeichner", "label": { "default": "Zeichner" } },
+      { "id": "occupation-künstler", "label": { "default": "Künstler" } },
+      { "id": "occupation-emperor", "label": { "default": "emperor" } },
+      {
+        "id": "occupation-imperial_vice_chancellor",
+        "label": { "default": "imperial vice chancellor" }
+      },
+      { "id": "occupation-architect", "label": { "default": "architect" } },
+      {
+        "id": "occupation-obersthofmeister/head_of_the_court_household",
+        "label": { "default": "Obersthofmeister/head of the court household" }
+      },
+      {
+        "id": "occupation-politician_and_lawyer",
+        "label": { "default": "politician and lawyer" }
+      },
+      {
+        "id": "occupation-architect_and_minister",
+        "label": { "default": "architect and minister" }
+      },
+      { "id": "occupation-sculptor", "label": { "default": "sculptor" } },
+      { "id": "occupation-scholar", "label": { "default": "scholar" } },
+      { "id": "occupation-duke", "label": { "default": "duke" } },
+      { "id": "occupation-painter", "label": { "default": "painter" } }
+    ],
     "place-type": [
       { "id": "place-type-building", "label": { "default": "building" } }
     ],
@@ -5914,659 +6739,7 @@
       { "id": "role-owner", "label": { "default": "Owner" } }
     ]
   },
-  "unmappedEntries": [
-    {
-      "id": "hofburg-P01",
-      "label": "Aman, Johann",
-      "source-citation": "https://biographien.ac.at/ID-0.3020276-1;https://www.architektenlexikon.at/de/1185.htm",
-      "linkedIds": "q:Q1404630;gnd:135708885;apis:90455",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 2,
-      "error": "validation error for entity in row: 2 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P02",
-      "label": "Anonym",
-      "gender": "unknown",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 3,
-      "error": "validation error for entity in row: 3 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P03",
-      "label": "Fischer von Erlach, Joseph Emanuel",
-      "source-citation": "https://de.wikisource.org/wiki/BLK%C3%96:Fischer_von_Erlach,_Joseph_Emanuel_Freiherr",
-      "linkedIds": "q:Q84588;gnd:118683721",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 4,
-      "error": "validation error for entity in row: 4 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P04",
-      "label": "Remy, Ludwig Gabriel von",
-      "source-citation": "https://biographien.ac.at/ID-0.3046484-1",
-      "linkedIds": "q:Q1874423;gnd:116437618;apis:46185",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 5,
-      "error": "validation error for entity in row: 5 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P05",
-      "label": "Höhenrieder Johann",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 6,
-      "error": "validation error for entity in row: 6 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P06",
-      "label": "Hetzendorf von Hohenberg, Johann Ferdinand",
-      "source-citation": "https://biographien.ac.at/ID-0.3028408-1",
-      "linkedIds": "q:Q1693429;gnd:118774743;apis:77983",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 7,
-      "error": "validation error for entity in row: 7 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P07",
-      "label": "Montoyer, Louis de",
-      "linkedIds": "q:Q327170;gnd:129233307",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 8,
-      "error": "validation error for entity in row: 8 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P08",
-      "label": "Ortner, Anton",
-      "source-citation": "https://www.architektenlexikon.at/de/1201.htm",
-      "linkedIds": "q:Q98684057;gnd:1117818292",
-      "gender": "male",
-      "occupations": "Zeichner",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 9,
-      "error": "validation error for entity in row: 9 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P09",
-      "label": "Gfall, Johann",
-      "source-citation": "https://de.wikisource.org/wiki/BLK%C3%96:Gfall,_Anton",
-      "linkedIds": "q:Q94619379;gnd:129111554",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 10,
-      "error": "validation error for entity in row: 10 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P10",
-      "label": "Jadot, Jean Nicolas",
-      "source-citation": "https://de.wikisource.org/wiki/BLK%C3%96:Jadot_Baron_de_Ville-Issey,_Johann_Niklas_von",
-      "linkedIds": "q:Q1685720;gnd:129197785",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 11,
-      "error": "validation error for entity in row: 11 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P11",
-      "label": "Hildebrandt, Johann Lucas von",
-      "source-citation": "https://de.wikisource.org/wiki/BLK%C3%96:Hildebrand,_Johann_Lucas_von",
-      "linkedIds": "q:Q84507;gnd:118550950",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 12,
-      "error": "validation error for entity in row: 12 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P12",
-      "label": "Kirschner, Ferdinand von",
-      "source-citation": "https://biographien.ac.at/ID-0.3033844-1",
-      "linkedIds": "q:Q88297;gnd:1013623398;apis:92264",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 13,
-      "error": "validation error for entity in row: 13 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P13",
-      "label": "Hasenauer, Carl von",
-      "source-citation": "https://biographien.ac.at/ID-0.3033844-1",
-      "linkedIds": "q:Q84541;gnd:118546597;apis:92211",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 14,
-      "error": "validation error for entity in row: 14 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P14",
-      "label": "Schmidt, Friedrich Frh. von",
-      "source-citation": "https://biographien.ac.at/ID-0.3055248-1",
-      "linkedIds": "q:Q77431;gnd:118608770;apis:40649",
-      "gender": "male",
-      "occupations": "Architekt",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 15,
-      "error": "validation error for entity in row: 15 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P15",
-      "label": "Salomon, Kleiner",
-      "source-citation": "https://de.wikisource.org/wiki/BLK%C3%96:Kleiner,_Salomon",
-      "linkedIds": "q:Q2215015;gnd:118723464",
-      "gender": "male",
-      "occupations": "Zeichner",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 16,
-      "error": "validation error for entity in row: 16 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P16",
-      "label": "Semper, Gottfried",
-      "source-citation": "https://biographien.ac.at/ID-0.3050652-1",
-      "linkedIds": "q:Q61342;gnd:118613154;apis:34921",
-      "gender": "male",
-      "occupations": "Künstler",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 17,
-      "error": "validation error for entity in row: 17 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P18",
-      "label": "Karl VI",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Karl_VI.",
-      "linkedIds": "q:Q150665;gnd:118560107",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 18,
-      "error": "validation error for entity in row: 18 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P19",
-      "label": "Franz Joseph I",
-      "source-citation": "https://biographien.ac.at/ID-0.3024398-1;https://www.geschichtewiki.wien.gv.at/Franz_Joseph_I.",
-      "linkedIds": "q:Q51056;gnd:118535013",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 19,
-      "error": "validation error for entity in row: 19 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P21",
-      "label": "Schönborn, Conrad Adolph von",
-      "linkedIds": "q:Q59653363;gnd:120172356",
-      "gender": "male",
-      "occupations": "imperial vice chancellor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 21,
-      "error": "validation error for entity in row: 21 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P22",
-      "label": "Neumann, Balthasar",
-      "source-citation": "https://de.wikipedia.org/wiki/Balthasar_Neumann",
-      "linkedIds": "q:Q61349;gnd:118587269",
-      "gender": "male",
-      "occupations": "architect",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 22,
-      "error": "validation error for entity in row: 22 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P23",
-      "label": "Hohenlohe-Schillingfürst, Konstantin Prinz von",
-      "source-citation": "https://biographien.ac.at/ID-0.3026608-1",
-      "linkedIds": "apis:76850",
-      "gender": "male",
-      "occupations": "Obersthofmeister/head of the court household",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 23,
-      "error": "validation error for entity in row: 23 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P24",
-      "label": "Lasser von Zollheim, Joseph Baron von",
-      "source-citation": "https://biographien.ac.at/ID-0.3035886-1",
-      "linkedIds": "q:Q1705115;gnd:136320465;apis:64728",
-      "gender": "male",
-      "occupations": "politician and lawyer",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 24,
-      "error": "validation error for entity in row: 24 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P25",
-      "label": "Koechlin, Karl",
-      "source-citation": "https://biographien.ac.at/ID-0.3030414-1",
-      "linkedIds": "q:Q55907923;gnd:1013663128;apis:70018",
-      "gender": "male",
-      "occupations": "architect and minister",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 25,
-      "error": "validation error for entity in row: 25 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P26",
-      "label": "Boffrand, Germain",
-      "source-citation": "https://www.sueddeutscher-barock.ch/In-Meister/a-g/Boffrand_Germain.html",
-      "linkedIds": "q:Q1311013;gnd:123285852",
-      "gender": "male",
-      "occupations": "architect",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 26,
-      "error": "validation error for entity in row: 26 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P27",
-      "label": "Mattielli, Lorenzo",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/index.php?title=Lorenzo_Mattielli&oldid=796772",
-      "linkedIds": "q:Q1455126;gnd:119286947",
-      "gender": "male",
-      "occupations": "sculptor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 27,
-      "error": "validation error for entity in row: 27 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P28",
-      "label": "Albrecht, Conrad Adolph von",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Conrad_Adolph_von_Albrecht",
-      "linkedIds": "q:Q59653363;gnd:120172356",
-      "gender": "male",
-      "occupations": "scholar",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 28,
-      "error": "validation error for entity in row: 28 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P29",
-      "label": "Francis II/I",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Franz_II._(I.)",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 29,
-      "error": "validation error for entity in row: 29 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P31",
-      "label": "Leopold VI of Babenberg",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Leopold_VI.",
-      "gender": "male",
-      "occupations": "duke",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 30,
-      "error": "validation error for entity in row: 30 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P32",
-      "label": "Friedrich II of Babenberg",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Friedrich_II._der_Streitbare",
-      "gender": "male",
-      "occupations": "duke",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 31,
-      "error": "validation error for entity in row: 31 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P33",
-      "label": "Ferdinand I",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Ferdinand_I._(Heiliges_R%C3%B6misches_Reich)",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 32,
-      "error": "validation error for entity in row: 32 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P34",
-      "label": "Rudolf II",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Rudolf_II.",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 33,
-      "error": "validation error for entity in row: 33 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P35",
-      "label": "Maximilian II",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Maximilian_II.",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 34,
-      "error": "validation error for entity in row: 34 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P36",
-      "label": "Ferdinand II",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Ferdinand_II._(Heiliges_R%C3%B6misches_Reich)",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 35,
-      "error": "validation error for entity in row: 35 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P37",
-      "label": "Leopold I",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Leopold_I.",
-      "gender": "male",
-      "occupations": "emperor",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 36,
-      "error": "validation error for entity in row: 36 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    },
-    {
-      "id": "hofburg-P38",
-      "label": "Alt, Rudolf von",
-      "source-citation": "https://www.geschichtewiki.wien.gv.at/Rudolf_von_Alt",
-      "linkedIds": "q:Q638183;gnd:118502204",
-      "gender": "male",
-      "occupations": "painter",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 37,
-      "error": "validation error for entity in row: 37 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    }
-  ],
+  "unmappedEntries": [],
   "collections": {
     "all": {
       "label": "hofburg",
@@ -6652,7 +6825,42 @@
         "hofburg-G02",
         "hofburg-G03",
         "hofburg-G04",
+        "hofburg-P01",
+        "hofburg-P02",
+        "hofburg-P03",
+        "hofburg-P04",
+        "hofburg-P05",
+        "hofburg-P06",
+        "hofburg-P07",
+        "hofburg-P08",
+        "hofburg-P09",
+        "hofburg-P10",
+        "hofburg-P11",
+        "hofburg-P12",
+        "hofburg-P13",
+        "hofburg-P14",
+        "hofburg-P15",
+        "hofburg-P16",
+        "hofburg-P18",
+        "hofburg-P19",
         "hofburg-P20",
+        "hofburg-P21",
+        "hofburg-P22",
+        "hofburg-P23",
+        "hofburg-P24",
+        "hofburg-P25",
+        "hofburg-P26",
+        "hofburg-P27",
+        "hofburg-P28",
+        "hofburg-P29",
+        "hofburg-P31",
+        "hofburg-P32",
+        "hofburg-P33",
+        "hofburg-P34",
+        "hofburg-P35",
+        "hofburg-P36",
+        "hofburg-P37",
+        "hofburg-P38",
         "hofburg-L01",
         "hofburg-L02",
         "hofburg-L03",
@@ -7469,7 +7677,42 @@
         "hofburg-G02",
         "hofburg-G03",
         "hofburg-G04",
+        "hofburg-P01",
+        "hofburg-P02",
+        "hofburg-P03",
+        "hofburg-P04",
+        "hofburg-P05",
+        "hofburg-P06",
+        "hofburg-P07",
+        "hofburg-P08",
+        "hofburg-P09",
+        "hofburg-P10",
+        "hofburg-P11",
+        "hofburg-P12",
+        "hofburg-P13",
+        "hofburg-P14",
+        "hofburg-P15",
+        "hofburg-P16",
+        "hofburg-P18",
+        "hofburg-P19",
         "hofburg-P20",
+        "hofburg-P21",
+        "hofburg-P22",
+        "hofburg-P23",
+        "hofburg-P24",
+        "hofburg-P25",
+        "hofburg-P26",
+        "hofburg-P27",
+        "hofburg-P28",
+        "hofburg-P29",
+        "hofburg-P31",
+        "hofburg-P32",
+        "hofburg-P33",
+        "hofburg-P34",
+        "hofburg-P35",
+        "hofburg-P36",
+        "hofburg-P37",
+        "hofburg-P38",
         "hofburg-L01",
         "hofburg-L02",
         "hofburg-L03",

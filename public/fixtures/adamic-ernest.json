@@ -1398,6 +1398,98 @@
       "kind": "group"
     },
     {
+      "id": "adamic-ernest-pr-001",
+      "label": { "default": "Ernest Adamič" },
+      "alternativeLabels": [
+        {
+          "default": "Arnošt Adamič, Netko Adamič, AMI, Razorčev, Arnest a.e, a. a., Marko"
+        }
+      ],
+      "source": {
+        "citation": "https://www.slovenska-biografija.si/oseba/sbi1000070/"
+      },
+      "media": ["adamic-ernest-m-001"],
+      "relations": [
+        { "event": "adamic-ernest-bio-E1", "role": "role-person_born" },
+        { "event": "adamic-ernest-bio-E2", "role": "role-person_deceased" },
+        { "event": "adamic-ernest-bio-E3", "role": "role-was_student" },
+        {
+          "event": "adamic-ernest-bio-E4",
+          "role": "role-was_school_colleague"
+        },
+        { "event": "adamic-ernest-bio-E5", "role": "role-was_in_music_school" },
+        { "event": "adamic-ernest-bio-E6", "role": "role-was_soldier" },
+        { "event": "adamic-ernest-bio-E7", "role": "role-was_writer" },
+        { "event": "adamic-ernest-bio-E8", "role": "role-was_student" },
+        { "event": "adamic-ernest-bio-E9", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E10", "role": "role-was_husband" },
+        { "event": "adamic-ernest-bio-E11", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E12", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E13", "role": "role-was_fired" },
+        { "event": "adamic-ernest-bio-E14", "role": "role-was_writer" },
+        { "event": "adamic-ernest-bio-E15", "role": "role-was_writer" },
+        { "event": "adamic-ernest-bio-E16", "role": "role-was_moving" },
+        { "event": "adamic-ernest-bio-E21", "role": "role-was_arrested" },
+        { "event": "adamic-ernest-bio-E22", "role": "role-was_imprisoned" },
+        { "event": "adamic-ernest-bio-E23", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E24", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E25", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E26", "role": "role-was_working" },
+        { "event": "adamic-ernest-bio-E27", "role": "role-was_selfemployed" },
+        {
+          "event": "adamic-ernest-bio-E28",
+          "role": "role-was_writer_of_screenplay_and_director"
+        },
+        {
+          "event": "adamic-ernest-bio-E29",
+          "role": "role-was_writer_of_screenplay_and_director"
+        },
+        {
+          "event": "adamic-ernest-bio-E30",
+          "role": "role-was_writer_of_screenplay_and_director"
+        },
+        {
+          "event": "adamic-ernest-bio-E31",
+          "role": "role-was_writer_of_screenplay_and_director"
+        },
+        {
+          "event": "adamic-ernest-bio-E32",
+          "role": "role-was_writer_of_screenplay_and_director"
+        },
+        {
+          "event": "adamic-ernest-bio-E33",
+          "role": "role-was_writer_of_screenplay"
+        },
+        {
+          "event": "adamic-ernest-bio-E34",
+          "role": "role-was_writer_of_screenplay_and_director"
+        },
+        { "event": "adamic-ernest-bio-E35", "role": "role-was_brother" },
+        { "event": "adamic-ernest-bio-E36", "role": "role-was_brother" },
+        { "event": "adamic-ernest-bio-E37", "role": "role-was_brother" },
+        { "event": "adamic-ernest-bio-E38", "role": "role-was_uncle" },
+        { "event": "adamic-ernest-bio-E40", "role": "role-was_director" },
+        { "event": "adamic-ernest-bio-E41", "role": "role-was_director" },
+        {
+          "event": "adamic-ernest-bio-E42",
+          "role": "role-was_writer_of_screenplay"
+        }
+      ],
+      "kind": "person",
+      "gender": { "id": "male", "label": { "default": "male" } },
+      "occupations": [
+        { "id": "occupation-publicist", "label": { "default": "publicist" } },
+        {
+          "id": "occupation-film_director",
+          "label": { "default": "film director" }
+        },
+        {
+          "id": "occupation-screenwriter",
+          "label": { "default": "screenwriter" }
+        }
+      ]
+    },
+    {
       "id": "adamic-ernest-pr-002",
       "label": { "default": "Emil Adamič" },
       "source": {
@@ -3942,6 +4034,17 @@
       },
       { "id": "group-type-television", "label": { "default": "television" } }
     ],
+    "occupation": [
+      { "id": "occupation-publicist", "label": { "default": "publicist" } },
+      {
+        "id": "occupation-film_director",
+        "label": { "default": "film director" }
+      },
+      {
+        "id": "occupation-screenwriter",
+        "label": { "default": "screenwriter" }
+      }
+    ],
     "place-type": [
       { "id": "place-type-city", "label": { "default": "city" } },
       { "id": "place-type-river", "label": { "default": "river" } },
@@ -4101,30 +4204,7 @@
       }
     ]
   },
-  "unmappedEntries": [
-    {
-      "id": "adamic-ernest-pr-001",
-      "label": "Ernest Adamič",
-      "alternativeLabels": "Arnošt Adamič, Netko Adamič, AMI, Razorčev, Arnest a.e, a. a., Marko",
-      "source-citation": "https://www.slovenska-biografija.si/oseba/sbi1000070/",
-      "media": "adamic-ernest-m-001",
-      "gender": "male",
-      "occupations": "publicist;film director;screenwriter",
-      "kind": "person",
-      "sheetName": "person",
-      "rowNumber": 2,
-      "error": "validation error for entity in row: 2 of sheet: person",
-      "zodError": {
-        "_errors": [],
-        "occupations": {
-          "0": { "_errors": ["Expected string, received object"] },
-          "1": { "_errors": ["Expected string, received object"] },
-          "2": { "_errors": ["Expected string, received object"] },
-          "_errors": []
-        }
-      }
-    }
-  ],
+  "unmappedEntries": [],
   "collections": {
     "all": {
       "label": "adamic-ernest",
@@ -4238,6 +4318,7 @@
         "adamic-ernest-gr-048",
         "adamic-ernest-gr-049",
         "adamic-ernest-gr-050",
+        "adamic-ernest-pr-001",
         "adamic-ernest-pr-002",
         "adamic-ernest-pr-003",
         "adamic-ernest-pr-004",
@@ -4711,6 +4792,7 @@
         "adamic-ernest-gr-048",
         "adamic-ernest-gr-049",
         "adamic-ernest-gr-050",
+        "adamic-ernest-pr-001",
         "adamic-ernest-pr-002",
         "adamic-ernest-pr-003",
         "adamic-ernest-pr-004",

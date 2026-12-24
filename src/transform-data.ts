@@ -105,12 +105,11 @@ export function transformData(params: TransformDataParams): ImportData {
 
         /** ENTITIES */
         if (isEntityKind(kind)) {
-            const { entity, vocabularyEntries, validationResult, unmappedProperties } =
+            const { entity, vocabularyEntries, validationResult } =
                 createEntity({
                     entry,
                     kind,
                 });
-            // console.log(unmappedProperties);
 
             //if validation has error > add to unmappedEntries and continue
             if (validationResult !== undefined && validationResult.error !== undefined) {
@@ -156,7 +155,7 @@ export function transformData(params: TransformDataParams): ImportData {
                 });
             } else {
                 // Create new event
-                const { event, vocabularyEntries, upstreamEntities, unmappedProperties } =
+                const { event, vocabularyEntries, upstreamEntities } =
                     createEvent(entry);
                 events.push(event);
                 registerVocabularyEntries(vocabularyEntries);

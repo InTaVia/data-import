@@ -1,0 +1,59 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "plugins": [
+        "typescript",
+        "unicorn",
+        "oxc",
+        "import",
+        "promise"
+    ],
+    "categories": {
+        "correctness": "error",
+        "suspicious": "error"
+    },
+    "options": {
+        "typeAware": true,
+        "reportUnusedDisableDirectives": "error"
+    },
+    "env": {
+        "browser": true,
+        "es2022": true
+    },
+    "rules": {
+        "eslint/no-shadow": "off",
+        "eslint/no-underscore-dangle": "off",
+        "eslint/no-unused-expressions": [
+            "error",
+            {
+                "allowShortCircuit": true,
+                "allowTernary": true
+            }
+        ],
+        "eslint/no-unused-vars": [
+            "error",
+            {
+                "args": "none",
+                "ignoreRestSiblings": true
+            }
+        ],
+        "typescript/consistent-return": "off",
+        "typescript/no-base-to-string": "off",
+        "typescript/no-unnecessary-type-assertion": "off",
+        "typescript/no-unsafe-type-assertion": "off",
+        "typescript/restrict-template-expressions": "off",
+        "unicorn/prefer-add-event-listener": "off"
+    },
+    "ignorePatterns": [
+        "dist"
+    ],
+    "overrides": [
+        {
+            "files": [
+                "test/**/*.ts"
+            ],
+            "rules": {
+                "typescript/no-floating-promises": "off"
+            }
+        }
+    ]
+}

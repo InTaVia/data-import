@@ -7,7 +7,6 @@ import type {
     UrlString,
     Event,
     EventEntityRelation,
-    EventKind,
     EntityRelationRole,
     EntityEventRelation,
     VocabularyEntry,
@@ -15,11 +14,6 @@ import type {
 
 type ProviderId = string;
 type Provider = Record<string, string>;
-
-interface LinkedId {
-    label: string;
-    url: UrlString;
-}
 
 //FIXME Move into Template
 const providers: Record<ProviderId, Provider> = {
@@ -411,9 +405,9 @@ export const mediaPropertyMappers: Record<string, Mapper> = {
     },
     kind: {
         mapper: (props) => {
-            return `${String(props.mediaKind)
+            return String(props.mediaKind)
                 .toLowerCase()
-                .replace(/ /g, "_")}` as MediaResource["kind"];
+                .replace(/ /g, "_") as MediaResource["kind"];
         },
         requiredSourceProps: ["mediaKind"],
     },
